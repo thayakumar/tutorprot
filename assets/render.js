@@ -26,6 +26,17 @@
     parent.append(a);
     return a;
   }
+  function makeImage(source, alt, lazy = false) {
+    if (!source || !/^(https?:\/\/|\.\.?\/|[\w-]|data:image\/(?:png|jpeg|webp|gif|avif);base64,)/i.test(source)) return;
+    const img = node('img');
+    img.src = source;
+    img.alt = alt || '';
+    if (lazy) {
+      img.loading = 'lazy';
+      img.decoding = 'async';
+    }
+    return img;
+  }
   function render(data) {
     root.replaceChildren();
     const page = pageKey ? data.pages?.[pageKey] : data;
@@ -65,11 +76,25 @@
       const pageLink = link(nav, data.pages?.[key]?.nav, href, 'page-link');
       if (key === pageKey) pageLink?.setAttribute('aria-current', 'page');
     }
-    for (const section of sections) {
-      link(nav, section.nav, section.id && '#' + encodeURIComponent(section.id));
+    const navigationPages = [
+      [undefined, './', data.sections],
+      ...Object.entries(pageLinks).map(([key, href]) => [key, href, data.pages?.[key]?.sections])
+    ];
+    for (const [key, href, entries] of navigationPages) {
+      for (const section of entries || []) {
+        if (!section.id) continue;
+        const item = link(nav, section.nav, href + '#' + encodeURIComponent(section.id));
+        if (preview && item) {
+          if (key === pageKey) item.href = '#' + encodeURIComponent(section.id);
+          else item.addEventListener('click', event => event.preventDefault());
+        }
+      }
     }
     if (preview) {
-      for (const pageLink of Array.from(nav.children).filter(item => item.className === 'page-link')) {
+      for (const pageLink of header.querySelectorAll('.brand')) {
+        pageLink.addEventListener('click', event => event.preventDefault());
+      }
+      for (const pageLink of nav.querySelectorAll('.page-link')) {
         pageLink.addEventListener('click', event => event.preventDefault());
       }
     }
@@ -82,7 +107,7 @@
       const type = ['hero', 'cards', 'cta'].includes(section.type) ? section.type : 'text';
       const area = node('section', 'section ' + type);
       if (section.id) area.id = section.id;
-      const styles = ['features', 'tiles', 'checklist', 'timeline', 'steps'];
+      const styles = ['features', 'tiles', 'checklist', 'timeline', 'steps', 'gallery'];
       const defaultStyles = { approach: 'features', subjects: 'tiles', benefits: 'checklist', lesson: 'timeline', 'first-lesson': 'steps' };
       const presentation = section.presentation ?? defaultStyles[section.id];
       if (styles.includes(presentation)) area.className += ' ' + presentation;
@@ -101,30 +126,35 @@
       }
       if (actions.childElementCount) copy.append(actions);
       if (copy.childElementCount) area.append(copy);
-      if (section.image && /^(https?:\/\/|\.\.?\/|[\w-]|data:image\/(?:png|jpeg|webp|gif|avif);base64,)/i.test(section.image)) {
+      const img = makeImage(section.image, section.imageAlt);
+      if (img) {
         const picture = node('figure', 'portrait');
-        const img = node('img');
-        img.src = section.image;
-        img.alt = section.imageAlt || '';
         picture.append(img);
         add(picture, 'figcaption', 'note', section.note);
         area.append(picture);
       } else {
         add(area, 'p', 'note', section.note);
       }
-      if (section.cards?.length) {
+      if (section.cards?.length || presentation === 'gallery') {
         const ordered = presentation === 'timeline' || presentation === 'steps';
         const grid = node(ordered ? 'ol' : 'ul', 'cards-grid');
         grid.setAttribute('role', 'list');
-        for (const card of section.cards) {
+        for (const card of section.cards || []) {
           const item = node('li', 'paper');
           if (/^#[\da-f]{6}$/i.test(card.color || '')) item.style.setProperty('--card', card.color);
+          const photo = makeImage(card.image, card.imageAlt, true);
+          if (presentation === 'gallery' && !photo) continue;
+          if (photo) {
+            photo.className = 'card-photo';
+            item.append(photo);
+          }
           add(item, 'span', 'symbol', card.symbol);
           add(item, hasHeading ? 'h3' : 'h2', '', card.heading);
           add(item, 'p', '', card.body);
           if (item.childElementCount) grid.append(item);
         }
         if (grid.childElementCount) area.append(grid);
+        else if (presentation === 'gallery') add(area, 'p', 'gallery-status', section.emptyMessage);
       }
       if (area.childElementCount) main.append(area);
     }

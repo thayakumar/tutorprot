@@ -134,6 +134,34 @@
       "presentation": "checklist"
     },
     {
+      "id": "learning-modules",
+      "type": "cards",
+      "presentation": "tiles",
+      "label": "CUSTOM LEARNING MATERIALS",
+      "heading": "Resources your child can keep using",
+      "body": "I create my own learning modules so your child can revisit the same explanations and practise independently between lessons.",
+      "cards": [
+        {
+          "symbol": "01",
+          "heading": "Lesson slides",
+          "body": "Go back over the concept and examples we worked through together.",
+          "color": "#f8f1d9"
+        },
+        {
+          "symbol": "02",
+          "heading": "Practice questions",
+          "body": "Try questions independently to see what feels clear and where you still need help.",
+          "color": "#d0ef69"
+        },
+        {
+          "symbol": "03",
+          "heading": "Module guide",
+          "body": "Use the terms of reference to see what the module covers.",
+          "color": "#fa91cd"
+        }
+      ]
+    },
+    {
       "id": "lesson",
       "type": "cards",
       "nav": "Lesson plan",
@@ -330,7 +358,9 @@
           "type": "text",
           "label": "TEACHING EXPERIENCE",
           "heading": "Where I’ve taught",
-          "body": "My teaching experience spans online private tutoring, coding classes, and school enrichment. I’ve worked with children and teens in both individual and mixed-ability classes."
+          "body": "My teaching experience spans online private tutoring, coding classes, and school enrichment. I’ve worked with children and teens in both individual and mixed-ability classes.",
+          "secondary": "See the teaching gallery",
+          "target": "teaching-gallery"
         },
         {
           "id": "teaching-roles",
@@ -376,6 +406,16 @@
               "color": "#fa91cd"
             }
           ]
+        },
+        {
+          "id": "teaching-gallery",
+          "type": "cards",
+          "presentation": "gallery",
+          "label": "IN THE CLASSROOM",
+          "heading": "Teaching gallery",
+          "body": "Photos from lessons, workshops, and school enrichment activities.",
+          "emptyMessage": "Teaching photos will be added here as they become available.",
+          "cards": []
         },
         {
           "id": "experience-progress",
