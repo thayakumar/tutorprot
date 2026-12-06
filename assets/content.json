@@ -36,29 +36,6 @@
       "note": "Small steps.\nBig aha! moments."
     },
     {
-      "id": "approach",
-      "type": "cards",
-      "nav": "How I teach",
-      "label": "MY TEACHING APPROACH",
-      "heading": "Make it click.",
-      "body": "I start by finding the step that feels confusing. Then we work through an example together and your child tries a similar one on their own.",
-      "cards": [
-        {
-          "symbol": "✎",
-          "heading": "Learn by doing",
-          "body": "We draw, discuss and practise so I can see how your child is thinking.",
-          "color": "#f8f1d9"
-        },
-        {
-          "symbol": "✷",
-          "heading": "A pace that fits",
-          "body": "We leave room for questions and spend extra time where it makes a difference.",
-          "color": "#d0ef69"
-        }
-      ],
-      "presentation": "features"
-    },
-    {
       "id": "subjects",
       "type": "cards",
       "nav": "Subjects",
@@ -86,6 +63,128 @@
         }
       ],
       "presentation": "tiles"
+    },
+    {
+      "id": "learning-modules",
+      "type": "cards",
+      "presentation": "tiles",
+      "label": "CUSTOM LEARNING MATERIALS",
+      "heading": "Resources your child can keep using",
+      "body": "I create my own learning modules so your child can revisit the same explanations and practise independently between lessons.",
+      "cards": [
+        {
+          "symbol": "01",
+          "heading": "Lesson slides",
+          "body": "Go back over the concept and examples we worked through together.",
+          "color": "#f8f1d9"
+        },
+        {
+          "symbol": "02",
+          "heading": "Practice questions",
+          "body": "Try questions independently to see what feels clear and where you still need help.",
+          "color": "#d0ef69"
+        },
+        {
+          "symbol": "03",
+          "heading": "Module guide",
+          "body": "Use the terms of reference to see what the module covers.",
+          "color": "#fa91cd"
+        }
+      ],
+      "secondary": "Try the sample module",
+      "target": "sample-module"
+    },
+    {
+      "id": "sample-module",
+      "type": "cards",
+      "presentation": "worksheet",
+      "nav": "Sample module",
+      "label": "FORM 5 SAINS KOMPUTER · SAMPLE MODULE",
+      "heading": "Can you spot the missing records?",
+      "body": "This sample shows how a module takes a student from a worked example to independent practice. Topic: database queries. By the end, your child should be able to choose which columns to display with SELECT and which rows to keep with WHERE.",
+      "cards": [
+        {
+          "heading": "Worked example",
+          "body": "A Books table has Title, Genre and Available columns. To list the titles of available science books, use SELECT Title FROM Books WHERE Genre = 'Science' AND Available = 1. SELECT returns the titles. WHERE keeps only rows that meet both conditions.",
+          "symbol": "EXAMPLE"
+        },
+        {
+          "heading": "Choose the columns",
+          "body": "Write a query that displays the Title and Genre for every book.",
+          "symbol": "PRACTICE 1",
+          "answer": "SELECT Title, Genre FROM Books;\nThere is no WHERE clause because the question asks for every row."
+        },
+        {
+          "heading": "Filter the rows",
+          "body": "List the titles of all available books, regardless of genre.",
+          "symbol": "PRACTICE 2",
+          "answer": "SELECT Title FROM Books WHERE Available = 1;\nKeep the availability condition and leave out the genre condition."
+        },
+        {
+          "heading": "Fix the logic",
+          "body": "A classmate uses OR to find available science books. Why might the results include a book they can’t borrow?",
+          "symbol": "PRACTICE 3",
+          "answer": "OR keeps rows that satisfy either condition. An unavailable science book could still match Genre = 'Science'. Use AND to require both conditions."
+        }
+      ],
+      "answerLabel": "Reveal answer"
+    },
+    {
+      "id": "tuitionhub",
+      "type": "cards",
+      "presentation": "report",
+      "label": "TUITIONHUB · PARENT REPORT PREVIEW",
+      "heading": "See what happened in class",
+      "body": "I use TuitionHub to share lesson reports. Parents can use a private link to see their child’s lesson topics, homework and feedback.",
+      "note": "Sample report · fictional student data",
+      "cards": [
+        {
+          "heading": "Topics covered",
+          "body": "Form 5 Sains Komputer · SQL SELECT, WHERE and AND."
+        },
+        {
+          "heading": "Homework",
+          "body": "Write one query that selects two columns and another that filters rows using two conditions."
+        },
+        {
+          "heading": "Tutor feedback",
+          "body": "The student selected the right columns independently. Next lesson, we’ll practise explaining when to use AND and OR."
+        }
+      ]
+    },
+    {
+      "id": "approach",
+      "type": "cards",
+      "label": "MY TEACHING APPROACH",
+      "heading": "Make it click.",
+      "body": "I start by finding the step that feels confusing. Then we work through an example together and your child tries a similar one on their own.",
+      "cards": [
+        {
+          "symbol": "✎",
+          "heading": "Learn by doing",
+          "body": "We draw, discuss and practise so I can see how your child is thinking.",
+          "color": "#f8f1d9"
+        },
+        {
+          "symbol": "✷",
+          "heading": "A pace that fits",
+          "body": "We leave room for questions and spend extra time where it makes a difference.",
+          "color": "#d0ef69"
+        },
+        {
+          "symbol": "✎",
+          "heading": "Make it hands-on",
+          "body": "We draw diagrams, work through examples, and talk through the reasoning.",
+          "color": "#d0ef69"
+        },
+        {
+          "symbol": "✷",
+          "heading": "Notice the small wins",
+          "body": "A quiz or short practice question helps us see what’s clicked and what to revisit.",
+          "color": "#fa91cd"
+        }
+      ],
+      "presentation": "features"
     },
     {
       "id": "benefits",
@@ -134,37 +233,8 @@
       "presentation": "checklist"
     },
     {
-      "id": "learning-modules",
-      "type": "cards",
-      "presentation": "tiles",
-      "label": "CUSTOM LEARNING MATERIALS",
-      "heading": "Resources your child can keep using",
-      "body": "I create my own learning modules so your child can revisit the same explanations and practise independently between lessons.",
-      "cards": [
-        {
-          "symbol": "01",
-          "heading": "Lesson slides",
-          "body": "Go back over the concept and examples we worked through together.",
-          "color": "#f8f1d9"
-        },
-        {
-          "symbol": "02",
-          "heading": "Practice questions",
-          "body": "Try questions independently to see what feels clear and where you still need help.",
-          "color": "#d0ef69"
-        },
-        {
-          "symbol": "03",
-          "heading": "Module guide",
-          "body": "Use the terms of reference to see what the module covers.",
-          "color": "#fa91cd"
-        }
-      ]
-    },
-    {
       "id": "lesson",
       "type": "cards",
-      "nav": "Lesson plan",
       "label": "A TYPICAL 60-MINUTE CLASS",
       "heading": "How a lesson flows",
       "cards": [
@@ -202,6 +272,154 @@
       "presentation": "timeline"
     },
     {
+      "id": "profile-intro",
+      "type": "text",
+      "label": "TUTOR PROFILE · PETALING JAYA, SELANGOR",
+      "heading": "Meet Thayananth Kumaresan",
+      "body": "I tutor secondary students online and coach children and teens in coding, digital creation, and AI literacy. I adapt the pace to each learner and use questions and hands-on practice to help them explain what they understand.",
+      "nav": "Profile"
+    },
+    {
+      "id": "education",
+      "type": "cards",
+      "presentation": "features",
+      "label": "EDUCATION",
+      "heading": "My academic background",
+      "cards": [
+        {
+          "symbol": "UM",
+          "heading": "Bachelor of Computer Science (Data Science)",
+          "body": "Universiti Malaya · 2021–2025 · Graduated with honours and distinction. CGPA 3.84.",
+          "color": "#d0ef69"
+        },
+        {
+          "symbol": "MMU",
+          "heading": "Diploma in Information Technology",
+          "body": "Multimedia University · 2019–2021 · CGPA 4.00. Named Best Student in the Diploma in IT.",
+          "color": "#fa91cd"
+        }
+      ]
+    },
+    {
+      "id": "recognition",
+      "type": "cards",
+      "presentation": "checklist",
+      "label": "SELECTED RECOGNITION",
+      "heading": "Academic and project awards",
+      "cards": [
+        {
+          "symbol": "UM",
+          "heading": "Dean’s Special Award",
+          "body": "Faculty of Computer Science, Universiti Malaya · 2025.",
+          "color": "#d0ef69"
+        },
+        {
+          "symbol": "01",
+          "heading": "ITEX Gold Award",
+          "body": "International Invention, Innovation & Technology Exhibition · 2024.",
+          "color": "#fa91cd"
+        },
+        {
+          "symbol": "03",
+          "heading": "HKUST Entrepreneurship Bootcamp",
+          "body": "Third place in the bootcamp challenge · 2025.",
+          "color": "#f8f1d9"
+        }
+      ]
+    },
+    {
+      "id": "experience-intro",
+      "type": "text",
+      "label": "TEACHING EXPERIENCE",
+      "heading": "Where I’ve taught",
+      "body": "My teaching experience spans online private tutoring, coding classes, and school enrichment. I’ve worked with children and teens in both individual and mixed-ability classes.",
+      "secondary": "See the teaching gallery",
+      "target": "teaching-gallery",
+      "nav": "Experience"
+    },
+    {
+      "id": "teaching-roles",
+      "type": "cards",
+      "presentation": "standard",
+      "label": "TEACHING ROLES",
+      "heading": "Tutoring, coding and school enrichment",
+      "cards": [
+        {
+          "symbol": "Mar 2024–present",
+          "heading": "Online private tutor",
+          "body": "One-to-one online tuition in ASK, Science and Mathematics for Forms 1–3, and Sains Komputer for Forms 4–5.",
+          "color": "#f8f1d9"
+        },
+        {
+          "symbol": "Sep 2026–present",
+          "heading": "CCA coach at Sri KDU Subang Jaya",
+          "body": "Through MySchool, I coach Digital Creators Club and AI & Future Innovators Lab. Students use Canva and CapCut, practise responsible AI use, and create projects they can present.",
+          "color": "#d0ef69"
+        },
+        {
+          "symbol": "Apr 2023–Sep 2025",
+          "heading": "Part-time tutor at Algorithmics",
+          "body": "Taught Scratch, Python, HTML/CSS, data science and app development. Adapted tasks for mixed-ability groups and updated parents at learning milestones.",
+          "color": "#fa91cd"
+        },
+        {
+          "symbol": "Apr–May 2023",
+          "heading": "Tutor at Arena Matriks Tuition Centre",
+          "body": "Taught Science and Mathematics in group lessons for Standards 4–6.",
+          "color": "#f8f1d9"
+        },
+        {
+          "symbol": "Oct 2022–Jan 2023",
+          "heading": "Tutor at Ascension (Astra)",
+          "body": "Delivered one-to-one tuition in IGCSE Combined Science.",
+          "color": "#d0ef69"
+        },
+        {
+          "symbol": "2025",
+          "heading": "Teach For Malaysia mentor",
+          "body": "Mentored in Program Komuniti Perkasa and led an eco-art activity.",
+          "color": "#fa91cd"
+        }
+      ]
+    },
+    {
+      "id": "teaching-gallery",
+      "type": "cards",
+      "presentation": "gallery",
+      "label": "IN THE CLASSROOM",
+      "heading": "Teaching gallery",
+      "body": "Photos from lessons, workshops, and school enrichment activities.",
+      "emptyMessage": "Teaching photos will be added here as they become available.",
+      "cards": []
+    },
+    {
+      "id": "experience-progress",
+      "type": "cards",
+      "presentation": "steps",
+      "label": "FOLLOWING PROGRESS",
+      "heading": "What happens after the lesson",
+      "cards": [
+        {
+          "symbol": "✎",
+          "heading": "Practise the skill",
+          "body": "Your child gets a short follow-up task alongside notes or resources to refer to.",
+          "color": "#d0ef69"
+        },
+        {
+          "symbol": "✓",
+          "heading": "Check understanding",
+          "body": "In later lessons, recap questions and chapter tests help us see what has stuck.",
+          "color": "#f8f1d9"
+        },
+        {
+          "symbol": "↗",
+          "heading": "Choose the next focus",
+          "body": "We use the results to decide what needs more practice and when to move on.",
+          "color": "#fa91cd"
+        }
+      ]
+    },
+    {
       "id": "first-lesson",
       "type": "cards",
       "nav": "",
@@ -232,229 +450,14 @@
     {
       "id": "trial",
       "type": "cta",
-      "nav": "Free trial",
       "label": "YOUR FIRST LESSON",
       "heading": "Try a full hour, free.",
       "body": "Your child can experience my teaching style in a free, one-to-one, 60-minute trial class. Afterwards, you can decide whether to continue. Send me their year level and subject on WhatsApp to find a time.",
       "action": "Book on WhatsApp",
-      "note": "1-to-1\n60 minutes"
+      "note": "1-to-1\n60 minutes",
+      "nav": "Free trial"
     }
   ],
   "brandMark": "✳",
-  "homeLabel": "Home",
-  "pages": {
-    "profile": {
-      "nav": "Profile",
-      "title": "Tutor Profile · Thayananth Kumaresan",
-      "description": "Meet Thayananth Kumaresan, a Computer Science graduate and online STEM tutor based in Petaling Jaya, Selangor.",
-      "sections": [
-        {
-          "id": "profile-intro",
-          "type": "hero",
-          "label": "TUTOR PROFILE · PETALING JAYA, SELANGOR",
-          "heading": "Meet Thayananth Kumaresan.",
-          "highlight": "STEM educator & Computer Science graduate",
-          "body": "I tutor secondary students online and coach children and teens in coding, digital creation, and AI literacy. I adapt the pace to each learner and use questions and hands-on practice to help them explain what they understand.",
-          "action": "Book a free 1-hour trial",
-          "image": "./assets/thayananth.webp",
-          "imageAlt": "Portrait of Thayananth Kumaresan",
-          "note": "Practise.\nAsk. Try again."
-        },
-        {
-          "id": "education",
-          "type": "cards",
-          "presentation": "features",
-          "label": "EDUCATION",
-          "heading": "My academic background",
-          "cards": [
-            {
-              "symbol": "UM",
-              "heading": "Bachelor of Computer Science (Data Science)",
-              "body": "Universiti Malaya · 2021–2025 · Graduated with honours and distinction. CGPA 3.84.",
-              "color": "#d0ef69"
-            },
-            {
-              "symbol": "MMU",
-              "heading": "Diploma in Information Technology",
-              "body": "Multimedia University · 2019–2021 · CGPA 4.00. Named Best Student in the Diploma in IT.",
-              "color": "#fa91cd"
-            }
-          ]
-        },
-        {
-          "id": "recognition",
-          "type": "cards",
-          "presentation": "checklist",
-          "label": "SELECTED RECOGNITION",
-          "heading": "Academic and project awards",
-          "cards": [
-            {
-              "symbol": "UM",
-              "heading": "Dean’s Special Award",
-              "body": "Faculty of Computer Science, Universiti Malaya · 2025.",
-              "color": "#d0ef69"
-            },
-            {
-              "symbol": "01",
-              "heading": "ITEX Gold Award",
-              "body": "International Invention, Innovation & Technology Exhibition · 2024.",
-              "color": "#fa91cd"
-            },
-            {
-              "symbol": "03",
-              "heading": "HKUST Entrepreneurship Bootcamp",
-              "body": "Third place in the bootcamp challenge · 2025.",
-              "color": "#f8f1d9"
-            }
-          ]
-        },
-        {
-          "id": "profile-values",
-          "type": "cards",
-          "presentation": "features",
-          "label": "WHAT GUIDES MY LESSONS",
-          "heading": "How I work with your child",
-          "cards": [
-            {
-              "symbol": "✎",
-              "heading": "Make it hands-on",
-              "body": "We draw diagrams, work through examples, and talk through the reasoning.",
-              "color": "#d0ef69"
-            },
-            {
-              "symbol": "✷",
-              "heading": "Notice the small wins",
-              "body": "A quiz or short practice question helps us see what’s clicked and what to revisit.",
-              "color": "#fa91cd"
-            }
-          ]
-        },
-        {
-          "id": "profile-first",
-          "type": "text",
-          "label": "BEFORE THE TRIAL",
-          "heading": "Tell me a little about your child",
-          "body": "Their year level and one topic they find difficult are enough to get started. You can also share a recent worksheet or project question so we have something familiar to work on."
-        },
-        {
-          "id": "profile-trial",
-          "type": "cta",
-          "nav": "",
-          "label": "YOUR FIRST LESSON",
-          "heading": "Try a full hour, free.",
-          "body": "Your child can experience my teaching style in a free, one-to-one, 60-minute trial class. Afterwards, you can decide whether to continue. Send me their year level and subject on WhatsApp to find a time.",
-          "action": "Book on WhatsApp",
-          "note": "1-to-1\n60 minutes"
-        }
-      ]
-    },
-    "experience": {
-      "nav": "Experience",
-      "title": "Teaching Experience · Thayananth Kumaresan",
-      "description": "Teaching experience in one-to-one secondary tutoring, coding classes, school enrichment and mentoring.",
-      "sections": [
-        {
-          "id": "experience-intro",
-          "type": "text",
-          "label": "TEACHING EXPERIENCE",
-          "heading": "Where I’ve taught",
-          "body": "My teaching experience spans online private tutoring, coding classes, and school enrichment. I’ve worked with children and teens in both individual and mixed-ability classes.",
-          "secondary": "See the teaching gallery",
-          "target": "teaching-gallery"
-        },
-        {
-          "id": "teaching-roles",
-          "type": "cards",
-          "presentation": "standard",
-          "label": "TEACHING ROLES",
-          "heading": "Tutoring, coding and school enrichment",
-          "cards": [
-            {
-              "symbol": "Mar 2024–present",
-              "heading": "Online private tutor",
-              "body": "One-to-one online tuition in ASK, Science and Mathematics for Forms 1–3, and Sains Komputer for Forms 4–5.",
-              "color": "#f8f1d9"
-            },
-            {
-              "symbol": "Sep 2026–present",
-              "heading": "CCA coach at Sri KDU Subang Jaya",
-              "body": "Through MySchool, I coach Digital Creators Club and AI & Future Innovators Lab. Students use Canva and CapCut, practise responsible AI use, and create projects they can present.",
-              "color": "#d0ef69"
-            },
-            {
-              "symbol": "Apr 2023–Sep 2025",
-              "heading": "Part-time tutor at Algorithmics",
-              "body": "Taught Scratch, Python, HTML/CSS, data science and app development. Adapted tasks for mixed-ability groups and updated parents at learning milestones.",
-              "color": "#fa91cd"
-            },
-            {
-              "symbol": "Apr–May 2023",
-              "heading": "Tutor at Arena Matriks Tuition Centre",
-              "body": "Taught Science and Mathematics in group lessons for Standards 4–6.",
-              "color": "#f8f1d9"
-            },
-            {
-              "symbol": "Oct 2022–Jan 2023",
-              "heading": "Tutor at Ascension (Astra)",
-              "body": "Delivered one-to-one tuition in IGCSE Combined Science.",
-              "color": "#d0ef69"
-            },
-            {
-              "symbol": "2025",
-              "heading": "Teach For Malaysia mentor",
-              "body": "Mentored in Program Komuniti Perkasa and led an eco-art activity.",
-              "color": "#fa91cd"
-            }
-          ]
-        },
-        {
-          "id": "teaching-gallery",
-          "type": "cards",
-          "presentation": "gallery",
-          "label": "IN THE CLASSROOM",
-          "heading": "Teaching gallery",
-          "body": "Photos from lessons, workshops, and school enrichment activities.",
-          "emptyMessage": "Teaching photos will be added here as they become available.",
-          "cards": []
-        },
-        {
-          "id": "experience-progress",
-          "type": "cards",
-          "presentation": "steps",
-          "label": "FOLLOWING PROGRESS",
-          "heading": "What happens after the lesson",
-          "cards": [
-            {
-              "symbol": "✎",
-              "heading": "Practise the skill",
-              "body": "Your child gets a short follow-up task alongside notes or resources to refer to.",
-              "color": "#d0ef69"
-            },
-            {
-              "symbol": "✓",
-              "heading": "Check understanding",
-              "body": "In later lessons, recap questions and chapter tests help us see what has stuck.",
-              "color": "#f8f1d9"
-            },
-            {
-              "symbol": "↗",
-              "heading": "Choose the next focus",
-              "body": "We use the results to decide what needs more practice and when to move on.",
-              "color": "#fa91cd"
-            }
-          ]
-        },
-        {
-          "id": "experience-trial",
-          "type": "cta",
-          "nav": "",
-          "label": "YOUR FIRST LESSON",
-          "heading": "Try a full hour, free.",
-          "body": "Your child can experience my teaching style in a free, one-to-one, 60-minute trial class. Afterwards, you can decide whether to continue. Send me their year level and subject on WhatsApp to find a time.",
-          "action": "Book on WhatsApp",
-          "note": "1-to-1\n60 minutes"
-        }
-      ]
-    }
-  }
+  "homeLabel": "Home"
 }

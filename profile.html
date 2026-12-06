@@ -1,2 +1,10 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#102f25"><title>Tutor Profile · Thayananth Kumaresan</title><link rel="stylesheet" href="./assets/style.css?v=5"><script defer src="./assets/render.js?v=5"></script></head><body data-page="profile"><div id="site"></div><noscript>This portfolio requires JavaScript.</noscript></body></html>
+<html lang="en"><head><meta charset="utf-8"><title>Tutor portfolio</title>
+<script>
+const previous = window.location.hash.slice(1);
+const aliases = {"profile-values": "approach", "profile-first": "first-lesson", "profile-trial": "trial"};
+const target = (Object.hasOwn(aliases, previous) ? aliases[previous] : previous) || 'profile-intro';
+window.location.replace('./#' + target);
+</script>
+<noscript><meta http-equiv="refresh" content="0;url=./#profile-intro"></noscript>
+</head><body><a href="./#profile-intro">Continue to the tutor portfolio</a></body></html>

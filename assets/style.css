@@ -346,3 +346,47 @@ body[data-page="experience"] main > .section:first-child .copy { max-width: 760p
   border-radius: 12px;
   color: var(--muted);
 }
+
+.worksheet {
+  background: var(--paper);
+  color: var(--deep);
+  --line: color-mix(in srgb, var(--deep) 20%, transparent);
+  --muted: var(--deep);
+}
+.worksheet .eyebrow { color: var(--deep); }
+.worksheet .cards-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 235px), 1fr));
+}
+.worksheet .paper { background: color-mix(in srgb, var(--paper) 68%, white); }
+.worksheet .symbol {
+  color: var(--deep);
+  font: 750 .73rem/1.4 var(--body), system-ui, sans-serif;
+  letter-spacing: .1em;
+}
+.answer {
+  margin-top: 13px;
+  border-top: 1px solid var(--line);
+  padding-top: 9px;
+}
+.answer summary { cursor: pointer; font-weight: 750; }
+.report .cards-grid {
+  grid-template-columns: 1fr;
+  max-width: 780px;
+  gap: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 15px;
+  background: var(--board);
+}
+.report .paper {
+  border: 0;
+  border-radius: 0;
+  padding: 16px 22px;
+}
+.report .paper + .paper { border-top: 1px solid var(--line); }
+.report .paper h3 { margin: 0; }
+.report > .note {
+  margin-top: 22px;
+  border-radius: 6px;
+  font: 700 .82rem/1.4 var(--body), system-ui, sans-serif;
+}

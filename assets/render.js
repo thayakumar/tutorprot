@@ -1,7 +1,5 @@
 (() => {
   const root = document.querySelector('#site');
-  const pageKey = document.body?.dataset.page;
-  const pageLinks = { profile: './profile.html', experience: './experience.html' };
   const preview = location.hash === '#editor-preview' && window.parent !== window;
   const node = (tag, cls, value) => {
     const element = document.createElement(tag);
@@ -39,12 +37,11 @@
   }
   function render(data) {
     root.replaceChildren();
-    const page = pageKey ? data.pages?.[pageKey] : data;
-    document.title = page?.title || 'Portfolio';
+    document.title = data.title || 'Portfolio';
     document.documentElement.lang = data.language || 'en';
     const meta = document.querySelector('meta[name="description"]') || node('meta');
     meta.name = 'description';
-    meta.content = page?.description || '';
+    meta.content = data.description || '';
     document.head.append(meta);
     for (const key of ['board', 'deep', 'ink', 'lime', 'pink', 'paper']) {
       document.documentElement.style.setProperty('--' + key, data.theme?.[key] || '');
@@ -53,13 +50,13 @@
       const value = data.theme?.[key]?.replace(/[^\p{L}\d -]/gu, '');
       document.documentElement.style.setProperty(property, value ? JSON.stringify(value) : '');
     }
-    const sections = page?.sections || [];
+    const sections = data.sections || [];
     const digits = (data.phone || '').replace(/\D/g, '');
     const whatsapp = /^\d{7,15}$/.test(digits) ? 'https://wa.me/' + digits + (data.message ? '?text=' + encodeURIComponent(data.message) : '') : '';
     const header = node('header', 'header');
     if (data.brand || data.brandNote || data.brandMark) {
       const brand = node('a', 'brand');
-      brand.href = './';
+      brand.href = '#site';
       add(brand, 'span', 'brand-mark', data.brandMark)?.setAttribute('aria-hidden', 'true');
       if (!data.brand && !data.brandNote) brand.setAttribute('aria-label', 'Home');
       const names = node('span');
@@ -70,33 +67,9 @@
     }
     const nav = node('nav');
     nav.setAttribute('aria-label', 'Main navigation');
-    const home = link(nav, data.homeLabel, './', 'page-link');
-    if (!pageKey) home?.setAttribute('aria-current', 'page');
-    for (const [key, href] of Object.entries(pageLinks)) {
-      const pageLink = link(nav, data.pages?.[key]?.nav, href, 'page-link');
-      if (key === pageKey) pageLink?.setAttribute('aria-current', 'page');
-    }
-    const navigationPages = [
-      [undefined, './', data.sections],
-      ...Object.entries(pageLinks).map(([key, href]) => [key, href, data.pages?.[key]?.sections])
-    ];
-    for (const [key, href, entries] of navigationPages) {
-      for (const section of entries || []) {
-        if (!section.id) continue;
-        const item = link(nav, section.nav, href + '#' + encodeURIComponent(section.id));
-        if (preview && item) {
-          if (key === pageKey) item.href = '#' + encodeURIComponent(section.id);
-          else item.addEventListener('click', event => event.preventDefault());
-        }
-      }
-    }
-    if (preview) {
-      for (const pageLink of header.querySelectorAll('.brand')) {
-        pageLink.addEventListener('click', event => event.preventDefault());
-      }
-      for (const pageLink of nav.querySelectorAll('.page-link')) {
-        pageLink.addEventListener('click', event => event.preventDefault());
-      }
+    link(nav, data.homeLabel, '#site');
+    for (const section of sections) {
+      if (section.id) link(nav, section.nav, '#' + encodeURIComponent(section.id));
     }
     link(nav, data.contactLabel, whatsapp, 'nav-contact');
     if (nav.childElementCount) header.append(nav);
@@ -107,7 +80,7 @@
       const type = ['hero', 'cards', 'cta'].includes(section.type) ? section.type : 'text';
       const area = node('section', 'section ' + type);
       if (section.id) area.id = section.id;
-      const styles = ['features', 'tiles', 'checklist', 'timeline', 'steps', 'gallery'];
+      const styles = ['features', 'tiles', 'checklist', 'timeline', 'steps', 'gallery', 'worksheet', 'report'];
       const defaultStyles = { approach: 'features', subjects: 'tiles', benefits: 'checklist', lesson: 'timeline', 'first-lesson': 'steps' };
       const presentation = section.presentation ?? defaultStyles[section.id];
       if (styles.includes(presentation)) area.className += ' ' + presentation;
@@ -151,6 +124,12 @@
           add(item, 'span', 'symbol', card.symbol);
           add(item, hasHeading ? 'h3' : 'h2', '', card.heading);
           add(item, 'p', '', card.body);
+          if (card.answer) {
+            const details = node('details', 'answer');
+            add(details, 'summary', '', section.answerLabel || 'Reveal answer');
+            add(details, 'p', '', card.answer);
+            item.append(details);
+          }
           if (item.childElementCount) grid.append(item);
         }
         if (grid.childElementCount) area.append(grid);
@@ -169,7 +148,14 @@
     fetch('./assets/content.json').then(response => {
       if (!response.ok) throw Error('Content unavailable');
       return response.json();
-    }).then(render).catch(() => {
+    }).then(data => {
+      render(data);
+      if (location.hash) {
+        let id;
+        try { id = decodeURIComponent(location.hash.slice(1)); } catch { return; }
+        document.getElementById(id)?.scrollIntoView();
+      }
+    }).catch(() => {
       root.textContent = 'The portfolio could not load. Please refresh or open it through a web server.';
     });
   }
