@@ -2,9 +2,9 @@
 <html lang="en"><head><meta charset="utf-8"><title>Tutor portfolio</title>
 <script>
 const previous = window.location.hash.slice(1);
-const aliases = {"profile-values": "approach", "profile-first": "first-lesson", "profile-trial": "trial"};
-const target = (Object.hasOwn(aliases, previous) ? aliases[previous] : previous) || 'profile-intro';
+const aliases = {"profile-intro":"education","profile-values": "approach", "profile-first": "first-lesson", "profile-trial": "trial"};
+const target = (Object.hasOwn(aliases, previous) ? aliases[previous] : previous) || 'education';
 window.location.replace('./#' + target);
 </script>
-<noscript><meta http-equiv="refresh" content="0;url=./#profile-intro"></noscript>
-</head><body><a href="./#profile-intro">Continue to the tutor portfolio</a></body></html>
+<noscript><meta http-equiv="refresh" content="0;url=./#education"></noscript>
+</head><body><a href="./#education">Continue to the tutor portfolio</a></body></html>

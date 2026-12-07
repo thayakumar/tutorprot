@@ -170,7 +170,8 @@
       if (location.hash) {
         let id;
         try { id = decodeURIComponent(location.hash.slice(1)); } catch { return; }
-        const target = document.getElementById(id) || (id === 'experience-intro' ? document.getElementById('teaching-roles') : null);
+        const aliases = new Map([['experience-intro', 'teaching-roles'], ['profile-intro', 'education']]);
+        const target = document.getElementById(id) || document.getElementById(aliases.get(id));
         target?.scrollIntoView();
       }
     }).catch(() => {

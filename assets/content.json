@@ -272,14 +272,6 @@
       "presentation": "timeline"
     },
     {
-      "id": "profile-intro",
-      "type": "text",
-      "label": "TUTOR PROFILE · PETALING JAYA, SELANGOR",
-      "heading": "Meet Thayananth Kumaresan",
-      "body": "I tutor secondary students online and coach children and teens in coding, digital creation, and AI literacy. I adapt the pace to each learner and use questions and hands-on practice to help them explain what they understand.",
-      "nav": "Profile"
-    },
-    {
       "id": "education",
       "type": "cards",
       "presentation": "features",
@@ -298,7 +290,8 @@
           "body": "Multimedia University · 2019–2021 · CGPA 4.00. Named Best Student in the Diploma in IT.",
           "color": "#fa91cd"
         }
-      ]
+      ],
+      "nav": "Profile"
     },
     {
       "id": "recognition",
