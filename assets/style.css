@@ -390,3 +390,32 @@ body[data-page="experience"] main > .section:first-child .copy { max-width: 760p
   border-radius: 6px;
   font: 700 .82rem/1.4 var(--body), system-ui, sans-serif;
 }
+
+.career-timeline .cards-grid {
+  display: block;
+  max-width: 860px;
+  margin-inline-start: 8px;
+  padding-inline-start: clamp(22px, 4vw, 44px);
+  border-inline-start: 1px solid var(--line);
+}
+.career-timeline .paper {
+  position: relative;
+  padding: 0 0 28px;
+  border: 0;
+  border-radius: 0;
+}
+.career-timeline .paper:last-child { padding-bottom: 3px; }
+.career-timeline .paper::before {
+  content: "";
+  position: absolute;
+  inset-block-start: 6px;
+  inset-inline-start: calc(-1 * clamp(22px, 4vw, 44px) - 7px);
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: var(--card, var(--lime));
+  box-shadow: 0 0 0 4px var(--deep);
+}
+.career-timeline .symbol { font-size: 1.25rem; }
+.career-timeline .paper h3 { margin-top: 5px; }
+.career-timeline .paper p { max-width: 65ch; }

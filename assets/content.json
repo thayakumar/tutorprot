@@ -328,33 +328,29 @@
       ]
     },
     {
-      "id": "experience-intro",
-      "type": "text",
-      "label": "TEACHING EXPERIENCE",
-      "heading": "Where I’ve taught",
-      "body": "My teaching experience spans online private tutoring, coding classes, and school enrichment. I’ve worked with children and teens in both individual and mixed-ability classes.",
-      "secondary": "See the teaching gallery",
-      "target": "teaching-gallery",
-      "nav": "Experience"
-    },
-    {
       "id": "teaching-roles",
       "type": "cards",
-      "presentation": "standard",
+      "presentation": "career-timeline",
       "label": "TEACHING ROLES",
       "heading": "Tutoring, coding and school enrichment",
       "cards": [
-        {
-          "symbol": "Mar 2024–present",
-          "heading": "Online private tutor",
-          "body": "One-to-one online tuition in ASK, Science and Mathematics for Forms 1–3, and Sains Komputer for Forms 4–5.",
-          "color": "#f8f1d9"
-        },
         {
           "symbol": "Sep 2026–present",
           "heading": "CCA coach at Sri KDU Subang Jaya",
           "body": "Through MySchool, I coach Digital Creators Club and AI & Future Innovators Lab. Students use Canva and CapCut, practise responsible AI use, and create projects they can present.",
           "color": "#d0ef69"
+        },
+        {
+          "symbol": "2025",
+          "heading": "Teach For Malaysia mentor",
+          "body": "Mentored in Program Komuniti Perkasa and led an eco-art activity.",
+          "color": "#fa91cd"
+        },
+        {
+          "symbol": "Mar 2024–present",
+          "heading": "Online private tutor",
+          "body": "One-to-one online tuition in ASK, Science and Mathematics for Forms 1–3, and Sains Komputer for Forms 4–5.",
+          "color": "#f8f1d9"
         },
         {
           "symbol": "Apr 2023–Sep 2025",
@@ -373,14 +369,9 @@
           "heading": "Tutor at Ascension (Astra)",
           "body": "Delivered one-to-one tuition in IGCSE Combined Science.",
           "color": "#d0ef69"
-        },
-        {
-          "symbol": "2025",
-          "heading": "Teach For Malaysia mentor",
-          "body": "Mentored in Program Komuniti Perkasa and led an eco-art activity.",
-          "color": "#fa91cd"
         }
-      ]
+      ],
+      "nav": "Experience"
     },
     {
       "id": "teaching-gallery",

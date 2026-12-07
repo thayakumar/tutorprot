@@ -80,7 +80,7 @@
       const type = ['hero', 'cards', 'cta'].includes(section.type) ? section.type : 'text';
       const area = node('section', 'section ' + type);
       if (section.id) area.id = section.id;
-      const styles = ['features', 'tiles', 'checklist', 'timeline', 'steps', 'gallery', 'worksheet', 'report'];
+      const styles = ['features', 'tiles', 'checklist', 'timeline', 'steps', 'gallery', 'worksheet', 'report', 'career-timeline'];
       const defaultStyles = { approach: 'features', subjects: 'tiles', benefits: 'checklist', lesson: 'timeline', 'first-lesson': 'steps' };
       const presentation = section.presentation ?? defaultStyles[section.id];
       if (styles.includes(presentation)) area.className += ' ' + presentation;
@@ -109,7 +109,7 @@
         add(area, 'p', 'note', section.note);
       }
       if (section.cards?.length || presentation === 'gallery') {
-        const ordered = presentation === 'timeline' || presentation === 'steps';
+        const ordered = ['timeline', 'steps', 'career-timeline'].includes(presentation);
         const grid = node(ordered ? 'ol' : 'ul', 'cards-grid');
         grid.setAttribute('role', 'list');
         for (const card of section.cards || []) {
@@ -153,7 +153,8 @@
       if (location.hash) {
         let id;
         try { id = decodeURIComponent(location.hash.slice(1)); } catch { return; }
-        document.getElementById(id)?.scrollIntoView();
+        const target = document.getElementById(id) || (id === 'experience-intro' ? document.getElementById('teaching-roles') : null);
+        target?.scrollIntoView();
       }
     }).catch(() => {
       root.textContent = 'The portfolio could not load. Please refresh or open it through a web server.';

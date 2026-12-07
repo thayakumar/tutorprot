@@ -2,9 +2,9 @@
 <html lang="en"><head><meta charset="utf-8"><title>Tutor portfolio</title>
 <script>
 const previous = window.location.hash.slice(1);
-const aliases = {"experience-trial": "trial"};
-const target = (Object.hasOwn(aliases, previous) ? aliases[previous] : previous) || 'experience-intro';
+const aliases = {"experience-trial": "trial", "experience-intro": "teaching-roles"};
+const target = (Object.hasOwn(aliases, previous) ? aliases[previous] : previous) || 'teaching-roles';
 window.location.replace('./#' + target);
 </script>
-<noscript><meta http-equiv="refresh" content="0;url=./#experience-intro"></noscript>
-</head><body><a href="./#experience-intro">Continue to the tutor portfolio</a></body></html>
+<noscript><meta http-equiv="refresh" content="0;url=./#teaching-roles"></noscript>
+</head><body><a href="./#teaching-roles">Continue to the tutor portfolio</a></body></html>
