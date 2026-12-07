@@ -218,24 +218,24 @@
       "heading": "Awards, scholarships & media",
       "cards": [
         {
-          "heading": "Shortlisted for the Royal Education Award",
-          "body": "Anugerah Pelajaran Diraja · Universiti Malaya",
+          "heading": "Shortlisted for the Royal Education Award, UM",
+          "body": "Universiti Malaya shortlisted me from a pool of about 100 faculty applicants in recognition of my performance throughout my degree.",
           "color": "#d0ef69"
         },
         {
-          "heading": "Best Student in the Diploma in IT",
+          "heading": "Best Student in the Diploma in Information Technology, MMU",
           "body": "Multimedia University · 2021\nAlso named to the diploma Dean’s List.",
           "color": "#fa91cd"
         },
         {
-          "heading": "Dean’s Special Award",
-          "body": "Faculty of Computer Science, Universiti Malaya · 2025\nAlso named to the degree Dean’s List.",
+          "heading": "Dean’s Special Award, UM",
+          "body": "Received this award for exemplary academic and co-curricular achievements.",
           "color": "#fa91cd"
         },
         {
-          "heading": "Scholarships",
-          "body": "UMW Scholarship · 2021\nMMU Merit Scholarship Award",
-          "color": "#d0ef69"
+          "heading": "Scholarship Awards",
+          "color": "#d0ef69",
+          "items": "UMW Scholarship · 2021\nMMU Merit Scholarship Award"
         },
         {
           "heading": "Featured on Bernama TV",
