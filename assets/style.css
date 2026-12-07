@@ -537,3 +537,43 @@ body[data-page="experience"] main > .section:first-child .copy { max-width: 760p
     padding-inline: 13px;
   }
 }
+
+.education .cards-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 315px), 1fr));
+}
+.education .paper {
+  padding: clamp(16px, 3vw, 30px);
+  background: color-mix(in srgb, var(--board) 85%, var(--ink));
+}
+.credential-header {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: clamp(8px, 2vw, 22px);
+  margin-bottom: 16px;
+}
+.credential-logo {
+  display: grid;
+  place-items: center;
+  min-height: 76px;
+  padding: 9px;
+  border-radius: 9px;
+  background: white;
+}
+.credential-logo img { display: block; width: 100%; max-width: 225px; height: 54px; object-fit: contain; }
+.paper .credential-grade {
+  grid-column: 2;
+  display: grid;
+  gap: 4px;
+  margin: 0;
+  padding: 8px 11px;
+  border: 1px solid var(--card, var(--lime));
+  border-radius: 9px;
+  color: var(--card, var(--lime));
+  text-align: center;
+  line-height: 1;
+}
+.credential-grade span { font-size: .72rem; font-weight: 800; letter-spacing: .08em; }
+.credential-grade strong { font-size: clamp(1.7rem, 3.4vw, 2.65rem); font-variant-numeric: tabular-nums; }
+.paper .credential-period { font-size: .9rem; }
+.education .paper h3 { font-size: clamp(1.28rem, 2.1vw, 1.7rem); }

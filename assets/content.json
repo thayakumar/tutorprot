@@ -181,21 +181,29 @@
     {
       "id": "education",
       "type": "cards",
-      "presentation": "features",
+      "presentation": "education",
       "label": "EDUCATION",
       "heading": "My academic background",
       "cards": [
         {
-          "symbol": "UM",
           "heading": "Bachelor of Computer Science (Data Science)",
-          "body": "Universiti Malaya · 2021–2025 · Graduated with honours and distinction. CGPA 3.84.",
-          "color": "#d0ef69"
+          "body": "Graduated with honours and distinction.",
+          "color": "#d0ef69",
+          "image": "./assets/education/universiti-malaya.webp",
+          "imageAlt": "Universiti Malaya",
+          "period": "2021–2025",
+          "metricLabel": "CGPA",
+          "metric": "3.84"
         },
         {
-          "symbol": "MMU",
           "heading": "Diploma in Information Technology",
-          "body": "Multimedia University · 2019–2021 · CGPA 4.00. Named Best Student in the Diploma in IT.",
-          "color": "#fa91cd"
+          "body": "Named Best Student in the Diploma in IT.",
+          "color": "#fa91cd",
+          "image": "./assets/education/multimedia-university.webp",
+          "imageAlt": "Multimedia University",
+          "period": "2019–2021",
+          "metricLabel": "CGPA",
+          "metric": "4.00"
         }
       ],
       "nav": "Profile"

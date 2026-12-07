@@ -117,7 +117,7 @@
       const type = ['hero', 'cards', 'cta'].includes(section.type) ? section.type : 'text';
       const area = node('section', 'section ' + type);
       if (section.id) area.id = section.id;
-      const styles = ['features', 'tiles', 'checklist', 'timeline', 'steps', 'gallery', 'worksheet', 'report', 'career-timeline'];
+      const styles = ['features', 'tiles', 'checklist', 'timeline', 'steps', 'gallery', 'worksheet', 'report', 'career-timeline', 'education'];
       const defaultStyles = { approach: 'features', subjects: 'tiles', benefits: 'checklist', lesson: 'timeline', 'first-lesson': 'steps' };
       const presentation = section.presentation ?? defaultStyles[section.id];
       if (styles.includes(presentation)) area.className += ' ' + presentation;
@@ -154,11 +154,26 @@
           if (/^#[\da-f]{6}$/i.test(card.color || '')) item.style.setProperty('--card', card.color);
           const photo = makeImage(card.image, card.imageAlt, true);
           if (presentation === 'gallery' && !photo) continue;
-          if (photo) {
+          if (presentation === 'education' && (photo || card.metric)) {
+            const credential = node('div', 'credential-header');
+            if (photo) {
+              const logo = node('div', 'credential-logo');
+              logo.append(photo);
+              credential.append(logo);
+            }
+            if (card.metric) {
+              const grade = node('p', 'credential-grade');
+              add(grade, 'span', '', card.metricLabel);
+              add(grade, 'strong', '', card.metric);
+              credential.append(grade);
+            }
+            item.append(credential);
+          } else if (photo) {
             photo.className = 'card-photo';
             item.append(photo);
           }
           add(item, 'span', 'symbol', card.symbol);
+          add(item, 'p', 'credential-period', card.period);
           add(item, hasHeading ? 'h3' : 'h2', '', card.heading);
           add(item, 'p', '', card.body);
           addLevels(item, card.levels);
