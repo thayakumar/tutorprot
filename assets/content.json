@@ -15,9 +15,9 @@
     "lime": "#d0ef69",
     "pink": "#fa91cd",
     "paper": "#f8f1d9",
-    "displayFont": "Atkinson Hyperlegible Next",
-    "handFont": "Atkinson Hyperlegible Next",
-    "bodyFont": "Atkinson Hyperlegible Next"
+    "displayFont": "Bricolage Grotesque",
+    "handFont": "Kalam",
+    "bodyFont": "DM Sans"
   },
   "sections": [
     {
