@@ -62,6 +62,40 @@
       "presentation": "tiles"
     },
     {
+      "id": "approach",
+      "type": "cards",
+      "label": "MY TEACHING APPROACH",
+      "heading": "Make it click.",
+      "body": "I start by finding the step that feels confusing. Then we work through an example together and your child tries a similar one on their own.",
+      "cards": [
+        {
+          "symbol": "✎",
+          "heading": "Learn by doing",
+          "body": "We draw, discuss and practise so I can see how your child is thinking.",
+          "color": "#f8f1d9"
+        },
+        {
+          "symbol": "✷",
+          "heading": "A pace that fits",
+          "body": "We leave room for questions and spend extra time where it makes a difference.",
+          "color": "#d0ef69"
+        },
+        {
+          "symbol": "✎",
+          "heading": "Make it hands-on",
+          "body": "We draw diagrams, work through examples, and talk through the reasoning.",
+          "color": "#d0ef69"
+        },
+        {
+          "symbol": "✷",
+          "heading": "Notice the small wins",
+          "body": "A quiz or short practice question helps us see what’s clicked and what to revisit.",
+          "color": "#fa91cd"
+        }
+      ],
+      "presentation": "features"
+    },
+    {
       "id": "learning-modules",
       "type": "cards",
       "presentation": "tiles",
@@ -148,40 +182,6 @@
           "body": "The student selected the right columns independently. Next lesson, we’ll practise explaining when to use AND and OR."
         }
       ]
-    },
-    {
-      "id": "approach",
-      "type": "cards",
-      "label": "MY TEACHING APPROACH",
-      "heading": "Make it click.",
-      "body": "I start by finding the step that feels confusing. Then we work through an example together and your child tries a similar one on their own.",
-      "cards": [
-        {
-          "symbol": "✎",
-          "heading": "Learn by doing",
-          "body": "We draw, discuss and practise so I can see how your child is thinking.",
-          "color": "#f8f1d9"
-        },
-        {
-          "symbol": "✷",
-          "heading": "A pace that fits",
-          "body": "We leave room for questions and spend extra time where it makes a difference.",
-          "color": "#d0ef69"
-        },
-        {
-          "symbol": "✎",
-          "heading": "Make it hands-on",
-          "body": "We draw diagrams, work through examples, and talk through the reasoning.",
-          "color": "#d0ef69"
-        },
-        {
-          "symbol": "✷",
-          "heading": "Notice the small wins",
-          "body": "A quiz or short practice question helps us see what’s clicked and what to revisit.",
-          "color": "#fa91cd"
-        }
-      ],
-      "presentation": "features"
     },
     {
       "id": "benefits",
