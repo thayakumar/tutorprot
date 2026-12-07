@@ -655,7 +655,7 @@ body[data-page="experience"] main > .section:first-child .copy { max-width: 760p
 #recognition .featured-card h3 { font-size: clamp(2rem, 4vw, 3.5rem); }
 .featured-photo {
   display: block;
-  width: min(100%, 850px);
+  width: min(100%, 520px);
   height: auto;
   margin: 22px auto 0;
   border-radius: 12px;
