@@ -155,7 +155,7 @@
         const grid = node(ordered ? 'ol' : 'ul', 'cards-grid');
         grid.setAttribute('role', 'list');
         for (const card of section.cards || []) {
-          const item = node('li', 'paper');
+          const item = node('li', card.featuredLabel ? 'paper featured-card' : 'paper');
           if (/^#[\da-f]{6}$/i.test(card.color || '')) item.style.setProperty('--card', card.color);
           const photo = makeImage(card.image, card.imageAlt, true);
           if (presentation === 'gallery' && !photo) continue;
@@ -173,10 +173,11 @@
               credential.append(grade);
             }
             item.append(credential);
-          } else if (photo) {
+          } else if (photo && !card.featuredLabel) {
             photo.className = 'card-photo';
             item.append(photo);
           }
+          add(item, 'p', 'featured-label', card.featuredLabel);
           add(item, 'span', 'symbol', card.symbol);
           add(item, 'p', 'credential-period', card.period);
           add(item, hasHeading ? 'h3' : 'h2', '', card.heading);
@@ -193,6 +194,10 @@
             add(details, 'summary', '', section.answerLabel || 'Reveal answer');
             add(details, 'p', '', card.answer);
             item.append(details);
+          }
+          if (photo && card.featuredLabel && presentation !== 'education') {
+            photo.className = 'featured-photo';
+            item.append(photo);
           }
           if (item.childElementCount) grid.append(item);
         }

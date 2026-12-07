@@ -220,7 +220,10 @@
         {
           "heading": "YSD Excellence Award",
           "body": "Yayasan Sime Darby named me its best all-rounder local scholar. The award recognises academic excellence and contributions through extracurricular activities, volunteering, and community initiatives.",
-          "color": "#d0ef69"
+          "color": "#d0ef69",
+          "image": "./assets/recognition/ysd-excellence-award.webp",
+          "imageAlt": "Thayananth holding his YSD Excellence Award on stage with the presenters.",
+          "featuredLabel": "YAYASAN SIME DARBY"
         },
         {
           "heading": "Shortlisted for the Royal Education Award, UM",
