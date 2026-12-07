@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=DM+Sans:wght@400;500;600;700;800&family=Kalam:wght@400;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Atkinson+Hyperlegible+Next:wght@400..800&family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=DM+Sans:wght@400;500;600;700;800&family=Kalam:wght@400;700&display=swap');
 
 :root {
   --board: #102f25;
@@ -7,11 +7,11 @@
   --lime: #d0ef69;
   --pink: #fa91cd;
   --paper: #f8f1d9;
-  --display: "Bricolage Grotesque";
-  --hand: Kalam;
-  --body: "DM Sans";
+  --display: "Atkinson Hyperlegible Next";
+  --hand: "Atkinson Hyperlegible Next";
+  --body: "Atkinson Hyperlegible Next";
   --line: color-mix(in srgb, var(--ink) 24%, transparent);
-  --muted: color-mix(in srgb, var(--ink) 78%, var(--deep));
+  --muted: color-mix(in srgb, var(--ink) 94%, var(--deep));
   --edge: clamp(18px, 4vw, 58px);
   color-scheme: dark;
 }
@@ -21,7 +21,7 @@ body {
   margin: 0;
   background: var(--deep);
   color: var(--ink);
-  font: 1rem/1.58 var(--body), system-ui, sans-serif;
+  font: clamp(1rem, .97rem + .22vw, 1.125rem)/1.65 var(--body), system-ui, sans-serif;
   overflow-wrap: anywhere;
 }
 a { color: inherit; text-decoration: none; }
@@ -53,9 +53,9 @@ p, h1, h2, h3, figure { margin: 0; }
   font-size: 1.55rem;
 }
 .brand b, .brand small { display: block; }
-.brand small { margin-top: 4px; color: var(--muted); font-size: .62rem; letter-spacing: .12em; }
+.brand small { margin-top: 4px; color: var(--muted); font-size: .72rem; letter-spacing: .08em; }
 nav { display: flex; flex-wrap: wrap; align-items: center; gap: 9px clamp(12px, 2vw, 29px); }
-nav a { padding-block: 5px; font-size: .88rem; font-weight: 700; }
+nav a { padding-block: 5px; font-size: .95rem; font-weight: 700; }
 nav a:hover, .secondary:hover { color: var(--lime); }
 .nav-contact {
   padding: 7px 16px;
@@ -71,13 +71,13 @@ nav a:hover, .secondary:hover { color: var(--lime); }
 .eyebrow {
   margin-bottom: .8rem;
   color: var(--lime);
-  font-size: .72rem;
+  font-size: .82rem;
   font-weight: 800;
-  letter-spacing: .15em;
+  letter-spacing: .1em;
 }
 .section h1, .section h2 {
-  font: 750 clamp(2.15rem, 5.1vw, 4.65rem)/.98 var(--display), system-ui, sans-serif;
-  letter-spacing: -.048em;
+  font: 750 clamp(2.15rem, 5.1vw, 4.65rem)/1.1 var(--display), system-ui, sans-serif;
+  letter-spacing: -.02em;
   white-space: pre-line;
   text-wrap: balance;
 }
@@ -97,19 +97,19 @@ nav a:hover, .secondary:hover { color: var(--lime); }
   inset: 0;
   z-index: -1;
   pointer-events: none;
-  opacity: .22;
+  opacity: .08;
   background:
     repeating-linear-gradient(167deg, transparent 0 43px, #d6e8ce20 54px, transparent 91px),
     radial-gradient(circle at center, #c7dbc660 .65px, transparent 1px) 0 0 / 5px 5px;
 }
-.hero h1, .hero h2 { font-size: clamp(3.45rem, 8.1vw, 7.6rem); line-height: .9; letter-spacing: -.08em; }
+.hero h1, .hero h2 { font-size: clamp(3.45rem, 7.3vw, 6.55rem); line-height: 1.02; letter-spacing: -.025em; }
 .highlight {
   margin-top: 18px;
   color: var(--lime);
-  font: 700 clamp(1.7rem, 3.35vw, 3.45rem)/1.14 var(--hand), cursive;
+  font: 700 clamp(1.7rem, 3.35vw, 3.45rem)/1.14 var(--hand), system-ui, sans-serif;
   white-space: pre-line;
 }
-.hero .body { max-width: 38ch; font-size: clamp(1rem, 1.55vw, 1.2rem); }
+.hero .body { max-width: 50ch; font-size: clamp(1.08rem, 1.5vw, 1.25rem); }
 .actions { display: flex; align-items: center; flex-wrap: wrap; gap: 14px 23px; margin-top: 26px; }
 .button {
   display: inline-flex;
@@ -163,7 +163,7 @@ nav a:hover, .secondary:hover { color: var(--lime); }
   padding: 14px 20px;
   background: var(--pink);
   color: var(--deep);
-  font: 700 clamp(1.05rem, 2.1vw, 1.5rem)/1.1 var(--hand), cursive;
+  font: 700 clamp(1.05rem, 2.1vw, 1.5rem)/1.1 var(--hand), system-ui, sans-serif;
   white-space: pre-line;
 }
 .portrait .note { position: absolute; right: -5%; bottom: 5%; transform: rotate(6deg); box-shadow: 3px 4px 0 #0005; }
@@ -179,11 +179,11 @@ nav a:hover, .secondary:hover { color: var(--lime); }
 .paper { padding: 23px; border: 1px solid var(--line); border-radius: 17px; }
 .paper h3, .paper h2 {
   margin-top: 8px;
-  font: 750 1.35rem/1.13 var(--display), system-ui, sans-serif;
+  font: 750 1.4rem/1.2 var(--display), system-ui, sans-serif;
   letter-spacing: -.02em;
 }
 .paper p { margin-top: 7px; color: var(--muted); white-space: pre-line; }
-.symbol { color: var(--card, var(--lime)); font: 700 1.48rem/1 var(--hand), cursive; }
+.symbol { color: var(--card, var(--lime)); font: 700 1.48rem/1 var(--hand), system-ui, sans-serif; }
 
 .features { background: linear-gradient(115deg, var(--board), var(--deep)); }
 .features .paper { background: color-mix(in srgb, var(--board) 85%, var(--ink)); }
@@ -192,7 +192,7 @@ nav a:hover, .secondary:hover { color: var(--lime); }
   background: var(--paper);
   color: var(--deep);
   --line: color-mix(in srgb, var(--deep) 21%, transparent);
-  --muted: color-mix(in srgb, var(--deep) 84%, var(--paper));
+  --muted: color-mix(in srgb, var(--deep) 94%, var(--paper));
 }
 .tiles .eyebrow, .checklist .eyebrow { color: var(--deep); }
 .tiles { border-bottom-style: dashed; }
@@ -500,7 +500,7 @@ body[data-page="experience"] main > .section:first-child .copy { max-width: 760p
   .header .brand-mark { flex: 0 0 34px; width: 34px; font-size: 1.25rem; }
   .header .brand { gap: 8px; min-width: 0; }
   .header .brand b { font-size: .92rem; }
-  .header .brand small { font-size: .55rem; }
+  .header .brand small { font-size: .68rem; }
   .nav-toggle {
     display: inline-flex;
     grid-column: 2;
