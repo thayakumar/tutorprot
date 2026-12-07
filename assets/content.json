@@ -44,19 +44,16 @@
       "body": "Online lessons for Malaysian secondary students. Here’s what I teach by form level.",
       "cards": [
         {
-          "symbol": "{ }",
           "heading": "Computer Science",
           "color": "#f8f1d9",
           "levels": "Asas Sains Komputer (ASK): Form 1, Form 2, Form 3\nSains Komputer: Form 4, Form 5"
         },
         {
-          "symbol": "∑",
           "heading": "Mathematics",
           "color": "#d0ef69",
           "levels": "Form 1, Form 2, Form 3"
         },
         {
-          "symbol": "⚗",
           "heading": "Science",
           "color": "#fa91cd",
           "levels": "Form 1, Form 2, Form 3"

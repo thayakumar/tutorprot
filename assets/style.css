@@ -444,3 +444,22 @@ body[data-page="experience"] main > .section:first-child .copy { max-width: 760p
   line-height: 1.25;
   text-transform: uppercase;
 }
+
+#subjects .cards-grid {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+}
+#subjects.tiles .paper {
+  min-height: 0;
+  padding: clamp(20px, 2.4vw, 30px);
+}
+#subjects.tiles .paper h3 {
+  font-size: clamp(1.65rem, 1.3rem + 1vw, 2.2rem);
+  line-height: 1.12;
+  margin-top: 0;
+}
+#subjects .level-group { margin-top: 16px; }
+#subjects .level-title { font-size: 1rem; }
+#subjects .level-chip {
+  font-size: .88rem;
+  padding: 5px 10px;
+}
