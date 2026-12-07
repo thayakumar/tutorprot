@@ -463,3 +463,26 @@ body[data-page="experience"] main > .section:first-child .copy { max-width: 760p
   font-size: .88rem;
   padding: 5px 10px;
 }
+
+#approach.features {
+  display: block;
+  padding-block: clamp(30px, 4.5vw, 60px);
+}
+#approach .copy .body { max-width: 68ch; }
+#approach.features .cards-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 22px;
+}
+#approach .paper { padding: clamp(15px, 2vw, 22px); }
+#approach.features .symbol {
+  min-width: 30px;
+  min-height: 30px;
+  font-size: 1rem;
+}
+@media (min-width: 1040px) {
+  #approach.features .cards-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+@media (max-width: 520px) {
+  #approach.features .cards-grid { grid-template-columns: 1fr; }
+}
