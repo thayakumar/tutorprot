@@ -577,3 +577,19 @@ body[data-page="experience"] main > .section:first-child .copy { max-width: 760p
 .credential-grade strong { font-size: clamp(1.7rem, 3.4vw, 2.65rem); font-variant-numeric: tabular-nums; }
 .paper .credential-period { font-size: .9rem; }
 .education .paper h3 { font-size: clamp(1.28rem, 2.1vw, 1.7rem); }
+
+.section-title {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 20px;
+}
+.section-badge {
+  padding: 6px 13px;
+  border: 1px solid color-mix(in srgb, var(--lime) 72%, transparent);
+  border-radius: 99px;
+  color: var(--lime);
+  background: var(--board);
+  font-size: clamp(.82rem, 1.6vw, .95rem);
+  font-weight: 750;
+}

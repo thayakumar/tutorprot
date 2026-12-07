@@ -123,9 +123,14 @@
       if (styles.includes(presentation)) area.className += ' ' + presentation;
       const copy = node('div', 'copy');
       add(copy, 'p', 'eyebrow', section.label);
+      const title = section.badge ? node('div', 'section-title') : copy;
       if (section.heading) {
-        add(copy, hasHeading ? 'h2' : 'h1', '', section.heading);
+        add(title, hasHeading ? 'h2' : 'h1', '', section.heading);
         hasHeading = true;
+      }
+      if (section.badge) {
+        add(title, 'p', 'section-badge', section.badge);
+        copy.append(title);
       }
       add(copy, 'p', 'highlight', section.highlight);
       add(copy, 'p', 'body', section.body);
