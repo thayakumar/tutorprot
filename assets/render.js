@@ -35,6 +35,22 @@
     }
     return img;
   }
+  function addLevels(card, value) {
+    if (!value) return;
+    for (const row of value.split('\n')) {
+      const colon = row.indexOf(':');
+      const title = colon < 0 ? '' : row.slice(0, colon).trim();
+      const labels = row.slice(colon + 1).split(',').map(label => label.trim()).filter(Boolean);
+      if (!labels.length) continue;
+      const group = node('div', 'level-group');
+      add(group, 'p', 'level-title', title);
+      const chips = node('ul', 'level-chips');
+      chips.setAttribute('role', 'list');
+      for (const label of labels) add(chips, 'li', 'level-chip', label);
+      group.append(chips);
+      card.append(group);
+    }
+  }
   function render(data) {
     root.replaceChildren();
     document.title = data.title || 'Portfolio';
@@ -124,6 +140,7 @@
           add(item, 'span', 'symbol', card.symbol);
           add(item, hasHeading ? 'h3' : 'h2', '', card.heading);
           add(item, 'p', '', card.body);
+          addLevels(item, card.levels);
           if (card.answer) {
             const details = node('details', 'answer');
             add(details, 'summary', '', section.answerLabel || 'Reveal answer');

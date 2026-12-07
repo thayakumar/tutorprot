@@ -46,20 +46,20 @@
         {
           "symbol": "{ }",
           "heading": "Computer Science",
-          "body": "Asas Sains Komputer (ASK) for Forms 1–3 and Sains Komputer for Forms 4–5.",
-          "color": "#f8f1d9"
+          "color": "#f8f1d9",
+          "levels": "Asas Sains Komputer (ASK): Form 1, Form 2, Form 3\nSains Komputer: Form 4, Form 5"
         },
         {
           "symbol": "∑",
           "heading": "Mathematics",
-          "body": "Forms 1–3. Work through examples and practise explaining each step.",
-          "color": "#d0ef69"
+          "color": "#d0ef69",
+          "levels": "Form 1, Form 2, Form 3"
         },
         {
           "symbol": "⚗",
           "heading": "Science",
-          "body": "Forms 1–3. Make sense of key ideas with diagrams, everyday examples, and guided questions.",
-          "color": "#fa91cd"
+          "color": "#fa91cd",
+          "levels": "Form 1, Form 2, Form 3"
         }
       ],
       "presentation": "tiles"
