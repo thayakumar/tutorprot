@@ -88,7 +88,28 @@
       if (section.id) link(nav, section.nav, '#' + encodeURIComponent(section.id));
     }
     link(nav, data.contactLabel, whatsapp, 'nav-contact');
-    if (nav.childElementCount) header.append(nav);
+    if (nav.childElementCount) {
+      nav.id = 'main-navigation';
+      const toggle = node('button', 'nav-toggle', data.menuLabel || 'Menu');
+      toggle.type = 'button';
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.setAttribute('aria-controls', nav.id);
+      function setMenu(open) {
+        toggle.setAttribute('aria-expanded', String(open));
+        nav.classList.toggle('is-open', open);
+      }
+      toggle.addEventListener('click', () => setMenu(toggle.getAttribute('aria-expanded') !== 'true'));
+      nav.addEventListener('click', event => {
+        if (event.target.closest('a')) setMenu(false);
+      });
+      header.addEventListener('keydown', event => {
+        if (event.key === 'Escape' && toggle.getAttribute('aria-expanded') === 'true') {
+          setMenu(false);
+          toggle.focus();
+        }
+      });
+      header.append(toggle, nav);
+    }
     if (header.childElementCount) root.append(header);
     const main = node('main');
     let hasHeading = false;

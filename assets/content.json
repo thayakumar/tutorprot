@@ -27,10 +27,8 @@
       "label": "ONLINE PRIVATE TUTORING · MALAYSIA",
       "heading": "Meet your\nnext tutor.",
       "highlight": "I’m Thayananth!",
-      "body": "One-to-one online lessons in Asas Sains Komputer, Sains Komputer, Mathematics and Science for secondary students. We work through tricky topics together and build confidence through practice.",
+      "body": "When schoolwork feels confusing, a little one-to-one support can make it click. I help your child work through tricky topics at their own pace and feel more confident tackling the next question on their own.",
       "action": "Book a free 1-hour trial",
-      "secondary": "See how I teach",
-      "target": "approach",
       "image": "./assets/thayananth.webp",
       "imageAlt": "Portrait of Thayananth Kumaresan",
       "note": "Small steps.\nBig aha! moments."
@@ -293,5 +291,6 @@
     }
   ],
   "brandMark": "✳",
-  "homeLabel": "Home"
+  "homeLabel": "Home",
+  "menuLabel": "Menu"
 }

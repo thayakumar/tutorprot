@@ -486,3 +486,54 @@ body[data-page="experience"] main > .section:first-child .copy { max-width: 760p
 @media (max-width: 520px) {
   #approach.features .cards-grid { grid-template-columns: 1fr; }
 }
+
+.nav-toggle { display: none; }
+@media (max-width: 720px) {
+  .header {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 10px;
+    padding-block: 10px;
+    min-height: 64px;
+  }
+  .header .brand-mark { flex: 0 0 34px; width: 34px; font-size: 1.25rem; }
+  .header .brand { gap: 8px; min-width: 0; }
+  .header .brand b { font-size: .92rem; }
+  .header .brand small { font-size: .55rem; }
+  .nav-toggle {
+    display: inline-flex;
+    grid-column: 2;
+    align-items: center;
+    gap: 7px;
+    min-height: 44px;
+    padding: 5px 9px;
+    border: 1px solid var(--line);
+    border-radius: 9px;
+    background: transparent;
+    color: var(--ink);
+    font: 750 .8rem/1 var(--body), system-ui, sans-serif;
+    cursor: pointer;
+  }
+  .nav-toggle::before {
+    content: "";
+    width: 13px;
+    height: 8px;
+    border-block: 1px solid currentColor;
+  }
+  .nav-toggle:focus-visible { outline: 2px solid var(--lime); outline-offset: 3px; }
+  .header nav { display: none; grid-column: 1 / -1; }
+  .header nav.is-open { display: grid; gap: 0; }
+  .header nav a {
+    display: flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 6px 9px;
+    border-top: 1px solid var(--line);
+  }
+  .header nav .nav-contact {
+    justify-self: start;
+    margin-top: 6px;
+    padding-inline: 13px;
+  }
+}
