@@ -272,6 +272,18 @@
           "heading": "Classroom group photo",
           "image": "./assets/gallery/classroom-group.webp",
           "imageAlt": "Thayananth smiling for a group selfie with students in a classroom."
+        },
+        {
+          "heading": "Digital Creators Club graduation",
+          "body": "Celebrating the end of the programme with students and their certificates.",
+          "image": "./assets/gallery/digital-creators-graduation.webp",
+          "imageAlt": "Thayananth with Digital Creators Club students holding graduation certificates."
+        },
+        {
+          "heading": "Speaking with students",
+          "body": "Speaking to students at an in-person event.",
+          "image": "./assets/gallery/student-event.webp",
+          "imageAlt": "Thayananth holding a microphone and speaking to a seated group of students."
         }
       ]
     },
