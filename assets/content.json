@@ -326,33 +326,6 @@
       ]
     },
     {
-      "id": "experience-progress",
-      "type": "cards",
-      "presentation": "steps",
-      "label": "FOLLOWING PROGRESS",
-      "heading": "What happens after the lesson",
-      "cards": [
-        {
-          "symbol": "✎",
-          "heading": "Practise the skill",
-          "body": "Your child gets a short follow-up task alongside notes or resources to refer to.",
-          "color": "#d0ef69"
-        },
-        {
-          "symbol": "✓",
-          "heading": "Check understanding",
-          "body": "In later lessons, recap questions and chapter tests help us see what has stuck.",
-          "color": "#f8f1d9"
-        },
-        {
-          "symbol": "↗",
-          "heading": "Choose the next focus",
-          "body": "We use the results to decide what needs more practice and when to move on.",
-          "color": "#fa91cd"
-        }
-      ]
-    },
-    {
       "id": "first-lesson",
       "type": "cards",
       "nav": "",
