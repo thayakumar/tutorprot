@@ -135,29 +135,6 @@
       "presentation": "timeline"
     },
     {
-      "id": "tuitionhub",
-      "type": "cards",
-      "presentation": "report",
-      "label": "TUITIONHUB · PARENT REPORT PREVIEW",
-      "heading": "See what happened in class",
-      "body": "I use TuitionHub to share lesson reports. Parents can use a private link to see their child’s lesson topics, homework and feedback.",
-      "note": "Sample report · fictional student data",
-      "cards": [
-        {
-          "heading": "Topics covered",
-          "body": "Form 5 Sains Komputer · SQL SELECT, WHERE and AND."
-        },
-        {
-          "heading": "Homework",
-          "body": "Write one query that selects two columns and another that filters rows using two conditions."
-        },
-        {
-          "heading": "Tutor feedback",
-          "body": "The student selected the right columns independently. Next lesson, we’ll practise explaining when to use AND and OR."
-        }
-      ]
-    },
-    {
       "id": "benefits",
       "type": "cards",
       "nav": "",
@@ -297,34 +274,6 @@
           "imageAlt": "Thayananth smiling for a group selfie with students in a classroom."
         }
       ]
-    },
-    {
-      "id": "first-lesson",
-      "type": "cards",
-      "nav": "",
-      "label": "FOR PARENTS",
-      "heading": "Your first class, step by step",
-      "cards": [
-        {
-          "symbol": "01",
-          "heading": "Tell me what’s tricky",
-          "body": "Share your child’s year level, subject and a topic or homework question they’d like help with.",
-          "color": "#f8f1d9"
-        },
-        {
-          "symbol": "02",
-          "heading": "Try a free one-hour class",
-          "body": "Your child will learn a concept and work through practice questions with me.",
-          "color": "#d0ef69"
-        },
-        {
-          "symbol": "03",
-          "heading": "Talk through next steps",
-          "body": "After the trial, I’ll share what I noticed and what we could practise next.",
-          "color": "#fa91cd"
-        }
-      ],
-      "presentation": "steps"
     },
     {
       "id": "trial",
