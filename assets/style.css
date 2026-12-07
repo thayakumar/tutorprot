@@ -610,14 +610,15 @@ body[data-page="experience"] main > .section:first-child .copy { max-width: 760p
 }
 #recognition .paper {
   padding: clamp(18px, 3vw, 30px);
-  background: color-mix(in srgb, var(--paper) 66%, white);
-}
-#recognition .paper:nth-child(-n+2) {
   background: color-mix(in srgb, var(--card, var(--paper)) 54%, var(--paper));
 }
-#recognition .paper h3 { margin: 0; font-size: clamp(1.35rem, 2.45vw, 2rem); }
-#recognition .paper:nth-child(-n+2) h3 { font-size: clamp(1.55rem, 3vw, 2.45rem); }
-#recognition .paper p { margin-top: 10px; font-size: clamp(1rem, 1.65vw, 1.12rem); }
+#recognition .paper h3 { margin: 0; font-size: clamp(1.55rem, 3vw, 2.45rem); }
+#recognition .paper p, #recognition .card-list {
+  margin-top: 10px;
+  font-size: clamp(1rem, 1.65vw, 1.12rem);
+}
+#recognition .card-list { padding-inline-start: 1.25em; }
+#recognition .card-list li + li { margin-top: 6px; }
 @media (max-width: 610px) {
   #recognition .cards-grid { grid-template-columns: 1fr; }
 }

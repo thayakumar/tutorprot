@@ -182,6 +182,12 @@
           add(item, hasHeading ? 'h3' : 'h2', '', card.heading);
           add(item, 'p', '', card.body);
           addLevels(item, card.levels);
+          const entries = (card.items || '').split('\n').map(value => value.trim()).filter(Boolean);
+          if (entries.length) {
+            const list = node('ul', 'card-list');
+            for (const entry of entries) add(list, 'li', '', entry);
+            item.append(list);
+          }
           if (card.answer) {
             const details = node('details', 'answer');
             add(details, 'summary', '', section.answerLabel || 'Reveal answer');

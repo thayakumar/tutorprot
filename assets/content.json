@@ -227,18 +227,23 @@
         },
         {
           "heading": "Dean’s Special Award",
-          "body": "Faculty of Computer Science, Universiti Malaya · 2025\nAlso named to the degree Dean’s List."
+          "body": "Faculty of Computer Science, Universiti Malaya · 2025\nAlso named to the degree Dean’s List.",
+          "color": "#fa91cd"
         },
         {
           "heading": "Scholarships",
-          "body": "UMW Scholarship · 2021\nMMU Merit Scholarship Award"
+          "body": "UMW Scholarship · 2021\nMMU Merit Scholarship Award",
+          "color": "#d0ef69"
         },
         {
-          "heading": "ITEX Gold Award",
-          "body": "ITEX · 2024\nThird place, HKUST Entrepreneurship Bootcamp Challenge · 2025"
+          "heading": "Featured on Bernama TV",
+          "body": "As president of the UM Data Analytics Club, I represented Universiti Malaya’s Faculty of Computer Science on Bernama TV and spoke about data science and AI for students.",
+          "color": "#d0ef69"
         },
         {
-          "heading": "Featured on Bernama TV"
+          "heading": "Competition Awards",
+          "items": "Sunway Agility Challenge · 2nd Place\nITEX 2024 · Gold Award\nInIIC 2023 · Gold & Best Video Award\niRISE 2023 · Best of Best & Gold Award\nIVCCII 2023 · Diamond Award\ni-Rie 2023 · Gold Award\nDell Hack2Hire 2023 · 3rd Place\nHKUST Entrepreneurship Bootcamp Challenge 2025 · 3rd Place",
+          "color": "#fa91cd"
         }
       ],
       "body": "From Best Student in my IT diploma to a Royal Education Award shortlist at Universiti Malaya, I’ve learned what steady practice can achieve. I bring that same step-by-step approach to tutoring."
