@@ -206,7 +206,9 @@
           "metric": "4.00"
         }
       ],
-      "nav": "Profile"
+      "nav": "Profile",
+      "resourceLabel": "Read my full résumé",
+      "resourceUrl": "https://drive.google.com/file/d/1mqWrKC31qvpAoo8mEz3rDKUOO2gniwfM/view"
     },
     {
       "id": "recognition",

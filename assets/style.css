@@ -622,3 +622,12 @@ body[data-page="experience"] main > .section:first-child .copy { max-width: 760p
 @media (max-width: 610px) {
   #recognition .cards-grid { grid-template-columns: 1fr; }
 }
+
+.section-resource {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  margin-top: 16px;
+}
+.section-resource::after { content: '↗' / ''; }

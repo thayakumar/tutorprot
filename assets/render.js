@@ -199,6 +199,13 @@
         if (grid.childElementCount) area.append(grid);
         else if (presentation === 'gallery') add(area, 'p', 'gallery-status', section.emptyMessage);
       }
+      if (/^https:\/\//i.test(section.resourceUrl || '')) {
+        const resource = link(area, section.resourceLabel, section.resourceUrl, 'section-resource secondary');
+        if (resource) {
+          resource.target = '_blank';
+          resource.rel = 'noopener noreferrer';
+        }
+      }
       if (area.childElementCount) main.append(area);
     }
     root.append(main);
