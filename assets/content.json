@@ -390,7 +390,20 @@
       "heading": "Teaching gallery",
       "body": "Photos from lessons, workshops, and school enrichment activities.",
       "emptyMessage": "Teaching photos will be added here as they become available.",
-      "cards": []
+      "cards": [
+        {
+          "heading": "School activity",
+          "body": "A group photo with students during a school activity.",
+          "image": "./assets/gallery/school-group.webp",
+          "imageAlt": "Thayananth posing with students in a covered school court."
+        },
+        {
+          "heading": "Hands-on workshop",
+          "body": "Working through an activity with printed materials and handwritten notes.",
+          "image": "./assets/gallery/workshop.webp",
+          "imageAlt": "Thayananth looking through printed materials at a workshop table with notes and markers."
+        }
+      ]
     },
     {
       "id": "experience-progress",
