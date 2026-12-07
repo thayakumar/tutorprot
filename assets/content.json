@@ -226,33 +226,6 @@
       "nav": "Profile"
     },
     {
-      "id": "recognition",
-      "type": "cards",
-      "presentation": "checklist",
-      "label": "SELECTED RECOGNITION",
-      "heading": "Academic and project awards",
-      "cards": [
-        {
-          "symbol": "UM",
-          "heading": "Dean’s Special Award",
-          "body": "Faculty of Computer Science, Universiti Malaya · 2025.",
-          "color": "#d0ef69"
-        },
-        {
-          "symbol": "01",
-          "heading": "ITEX Gold Award",
-          "body": "International Invention, Innovation & Technology Exhibition · 2024.",
-          "color": "#fa91cd"
-        },
-        {
-          "symbol": "03",
-          "heading": "HKUST Entrepreneurship Bootcamp",
-          "body": "Third place in the bootcamp challenge · 2025.",
-          "color": "#f8f1d9"
-        }
-      ]
-    },
-    {
       "id": "teaching-roles",
       "type": "cards",
       "presentation": "career-timeline",
