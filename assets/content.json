@@ -209,6 +209,39 @@
       "nav": "Profile"
     },
     {
+      "id": "recognition",
+      "type": "cards",
+      "presentation": "steps",
+      "label": "SELECTED RECOGNITION",
+      "heading": "Awards, scholarships & media",
+      "cards": [
+        {
+          "heading": "Royal Education Award shortlist",
+          "body": "Shortlisted for the Anugerah Pelajaran Diraja at Universiti Malaya."
+        },
+        {
+          "heading": "Degree honours",
+          "body": "Dean’s Special Award, Faculty of Computer Science, Universiti Malaya (2025).\nDean’s List Award, Universiti Malaya."
+        },
+        {
+          "heading": "Diploma honours",
+          "body": "Best Student in the Diploma in IT (2021) and Dean’s List Award, Multimedia University."
+        },
+        {
+          "heading": "Scholarships",
+          "body": "UMW Scholarship (2021) and MMU Merit Scholarship Award."
+        },
+        {
+          "heading": "Project and entrepreneurship awards",
+          "body": "ITEX Gold Award (2024) and third place in the HKUST Entrepreneurship Bootcamp Challenge (2025)."
+        },
+        {
+          "heading": "Featured on Bernama TV",
+          "body": "Television appearance on Bernama TV."
+        }
+      ]
+    },
+    {
       "id": "teaching-roles",
       "type": "cards",
       "presentation": "career-timeline",
