@@ -218,6 +218,11 @@
       "heading": "Awards, scholarships & media",
       "cards": [
         {
+          "heading": "YSD Excellence Award",
+          "body": "Yayasan Sime Darby named me its best all-rounder local scholar. The award recognises academic excellence and contributions through extracurricular activities, volunteering, and community initiatives.",
+          "color": "#d0ef69"
+        },
+        {
           "heading": "Shortlisted for the Royal Education Award, UM",
           "body": "Universiti Malaya shortlisted me from a pool of about 100 faculty applicants in recognition of my performance throughout my degree.",
           "color": "#d0ef69"

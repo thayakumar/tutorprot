@@ -631,3 +631,6 @@ body[data-page="experience"] main > .section:first-child .copy { max-width: 760p
   margin-top: 16px;
 }
 .section-resource::after { content: '↗' / ''; }
+
+#recognition .paper:first-child { grid-column: 1 / -1; }
+#recognition .paper:first-child p { max-width: 68ch; }
