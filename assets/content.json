@@ -96,6 +96,45 @@
       "presentation": "features"
     },
     {
+      "id": "lesson",
+      "type": "cards",
+      "label": "A TYPICAL 60-MINUTE CLASS",
+      "heading": "How a lesson flows",
+      "cards": [
+        {
+          "symbol": "5 min",
+          "heading": "Quick recap",
+          "body": "Recall the key ideas from the previous lesson.",
+          "color": "#f8f1d9"
+        },
+        {
+          "symbol": "25 min",
+          "heading": "One new concept",
+          "body": "Break it down and work through an example together.",
+          "color": "#d0ef69"
+        },
+        {
+          "symbol": "15 min",
+          "heading": "Guided practice",
+          "body": "Try questions with support as needed.",
+          "color": "#fa91cd"
+        },
+        {
+          "symbol": "10 min",
+          "heading": "Quick quiz",
+          "body": "Check understanding and spot anything that’s still unclear.",
+          "color": "#f8f1d9"
+        },
+        {
+          "symbol": "5 min",
+          "heading": "Review & homework",
+          "body": "Recap, share feedback and set homework.",
+          "color": "#d0ef69"
+        }
+      ],
+      "presentation": "timeline"
+    },
+    {
       "id": "learning-modules",
       "type": "cards",
       "presentation": "tiles",
@@ -228,45 +267,6 @@
         }
       ],
       "presentation": "checklist"
-    },
-    {
-      "id": "lesson",
-      "type": "cards",
-      "label": "A TYPICAL 60-MINUTE CLASS",
-      "heading": "How a lesson flows",
-      "cards": [
-        {
-          "symbol": "5 min",
-          "heading": "Quick recap",
-          "body": "Recall the key ideas from the previous lesson.",
-          "color": "#f8f1d9"
-        },
-        {
-          "symbol": "25 min",
-          "heading": "One new concept",
-          "body": "Break it down and work through an example together.",
-          "color": "#d0ef69"
-        },
-        {
-          "symbol": "15 min",
-          "heading": "Guided practice",
-          "body": "Try questions with support as needed.",
-          "color": "#fa91cd"
-        },
-        {
-          "symbol": "10 min",
-          "heading": "Quick quiz",
-          "body": "Check understanding and spot anything that’s still unclear.",
-          "color": "#f8f1d9"
-        },
-        {
-          "symbol": "5 min",
-          "heading": "Review & homework",
-          "body": "Recap, share feedback and set homework.",
-          "color": "#d0ef69"
-        }
-      ],
-      "presentation": "timeline"
     },
     {
       "id": "education",
