@@ -593,3 +593,31 @@ body[data-page="experience"] main > .section:first-child .copy { max-width: 760p
   font-size: clamp(.82rem, 1.6vw, .95rem);
   font-weight: 750;
 }
+
+.hero .section-title { gap: 14px; }
+.hero .section-badge { width: fit-content; }
+#recognition {
+  background: var(--paper);
+  color: var(--deep);
+  --muted: var(--deep);
+  --line: color-mix(in srgb, var(--deep) 24%, transparent);
+}
+#recognition .eyebrow { color: inherit; }
+#recognition .body { max-width: 64ch; }
+#recognition .cards-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+#recognition .paper {
+  padding: clamp(18px, 3vw, 30px);
+  background: color-mix(in srgb, var(--paper) 66%, white);
+}
+#recognition .paper:nth-child(-n+2) {
+  background: color-mix(in srgb, var(--card, var(--paper)) 54%, var(--paper));
+}
+#recognition .paper h3 { margin: 0; font-size: clamp(1.35rem, 2.45vw, 2rem); }
+#recognition .paper:nth-child(-n+2) h3 { font-size: clamp(1.55rem, 3vw, 2.45rem); }
+#recognition .paper p { margin-top: 10px; font-size: clamp(1rem, 1.65vw, 1.12rem); }
+@media (max-width: 610px) {
+  #recognition .cards-grid { grid-template-columns: 1fr; }
+}

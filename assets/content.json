@@ -27,11 +27,12 @@
       "label": "ONLINE PRIVATE TUTORING · MALAYSIA",
       "heading": "Meet your\nnext tutor.",
       "highlight": "I’m Thayananth!",
-      "body": "When schoolwork feels confusing, a little one-to-one support can make it click. I help your child work through tricky topics at their own pace and feel more confident tackling the next question on their own.",
+      "body": "When your child gets stuck, I help them break the problem down, practise at their own pace, and build the confidence to tackle the next question on their own.",
       "action": "Book a free 1-hour trial",
       "image": "./assets/thayananth.webp",
       "imageAlt": "Portrait of Thayananth Kumaresan",
-      "note": "Small steps.\nBig aha! moments."
+      "note": "Small steps.\nBig aha! moments.",
+      "badge": "Universiti Malaya · Dean’s Special Award"
     },
     {
       "id": "subjects",
@@ -211,35 +212,37 @@
     {
       "id": "recognition",
       "type": "cards",
-      "presentation": "steps",
+      "presentation": "standard",
       "label": "SELECTED RECOGNITION",
       "heading": "Awards, scholarships & media",
       "cards": [
         {
-          "heading": "Royal Education Award shortlist",
-          "body": "Shortlisted for the Anugerah Pelajaran Diraja at Universiti Malaya."
+          "heading": "Shortlisted for the Royal Education Award",
+          "body": "Anugerah Pelajaran Diraja · Universiti Malaya",
+          "color": "#d0ef69"
         },
         {
-          "heading": "Degree honours",
-          "body": "Dean’s Special Award, Faculty of Computer Science, Universiti Malaya (2025).\nDean’s List Award, Universiti Malaya."
+          "heading": "Best Student in the Diploma in IT",
+          "body": "Multimedia University · 2021\nAlso named to the diploma Dean’s List.",
+          "color": "#fa91cd"
         },
         {
-          "heading": "Diploma honours",
-          "body": "Best Student in the Diploma in IT (2021) and Dean’s List Award, Multimedia University."
+          "heading": "Dean’s Special Award",
+          "body": "Faculty of Computer Science, Universiti Malaya · 2025\nAlso named to the degree Dean’s List."
         },
         {
           "heading": "Scholarships",
-          "body": "UMW Scholarship (2021) and MMU Merit Scholarship Award."
+          "body": "UMW Scholarship · 2021\nMMU Merit Scholarship Award"
         },
         {
-          "heading": "Project and entrepreneurship awards",
-          "body": "ITEX Gold Award (2024) and third place in the HKUST Entrepreneurship Bootcamp Challenge (2025)."
+          "heading": "ITEX Gold Award",
+          "body": "ITEX · 2024\nThird place, HKUST Entrepreneurship Bootcamp Challenge · 2025"
         },
         {
-          "heading": "Featured on Bernama TV",
-          "body": "Television appearance on Bernama TV."
+          "heading": "Featured on Bernama TV"
         }
-      ]
+      ],
+      "body": "From Best Student in my IT diploma to a Royal Education Award shortlist at Universiti Malaya, I’ve learned what steady practice can achieve. I bring that same step-by-step approach to tutoring."
     },
     {
       "id": "teaching-roles",
