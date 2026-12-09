@@ -667,3 +667,57 @@ body[data-page="experience"] main > .section:first-child .copy { max-width: 760p
 #recognition .copy > .body {
   font-size: clamp(1.125rem, 1rem + .55vw, 1.3rem);
 }
+
+.testimonial-toggle {
+  margin: 18px 0 12px;
+  padding: 8px 14px;
+  min-height: 44px;
+  border: 1px solid var(--line);
+  border-radius: 99px;
+  background: var(--board);
+  color: var(--ink);
+  font: inherit;
+  cursor: pointer;
+}
+.testimonial-viewport { overflow-x: auto; }
+.testimonial-track {
+  --testimonial-gap: 14px;
+  display: flex;
+  width: max-content;
+  min-width: 100%;
+}
+.testimonial-track .cards-grid {
+  display: flex;
+  flex: 1 0 auto;
+  gap: var(--testimonial-gap);
+  margin: 0;
+  padding-inline-end: var(--testimonial-gap);
+}
+.testimonial-track .paper {
+  width: min(76vw, 310px);
+  white-space: normal;
+  background: var(--board);
+}
+.testimonial-copy { display: none !important; }
+.testimonial-media { padding-top: clamp(30px, 5vw, 62px); }
+.testimonial-media .paper { background: var(--board); }
+.testimonial-media video.card-photo { background: var(--deep); object-fit: contain; }
+@media (prefers-reduced-motion: no-preference) {
+  .testimonial-viewport.has-loop { overflow: hidden; }
+  .has-loop .testimonial-track {
+    min-width: 200%;
+    animation: testimonial-scroll 42s linear infinite;
+  }
+  .has-loop .testimonial-copy { display: flex !important; }
+  .has-loop:is(.is-paused, :focus-within) .testimonial-track { animation-play-state: paused; }
+  @media (hover: hover) {
+    .has-loop:hover .testimonial-track { animation-play-state: paused; }
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .testimonial-toggle { display: none; }
+  .testimonial-viewport { margin-top: 18px; }
+}
+@keyframes testimonial-scroll {
+  to { transform: translateX(-50%); }
+}

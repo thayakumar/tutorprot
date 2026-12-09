@@ -51,6 +51,31 @@
       card.append(group);
     }
   }
+  function addTestimonials(area, grid) {
+    const viewport = node('div', 'testimonial-viewport');
+    viewport.tabIndex = 0;
+    viewport.setAttribute('role', 'region');
+    viewport.setAttribute('aria-label', 'Testimonials');
+    const track = node('div', 'testimonial-track');
+    track.append(grid);
+    if (grid.childElementCount > 1) {
+      const duplicate = grid.cloneNode(true);
+      duplicate.classList.add('testimonial-copy');
+      duplicate.setAttribute('aria-hidden', 'true');
+      duplicate.inert = true;
+      track.append(duplicate);
+      viewport.classList.add('has-loop');
+      const pause = node('button', 'testimonial-toggle', 'Pause scrolling');
+      pause.type = 'button';
+      pause.addEventListener('click', () => {
+        const paused = viewport.classList.toggle('is-paused');
+        pause.textContent = paused ? 'Resume scrolling' : 'Pause scrolling';
+      });
+      area.append(pause);
+    }
+    viewport.append(track);
+    area.append(viewport);
+  }
   function render(data) {
     root.replaceChildren();
     document.title = data.title || 'Portfolio';
@@ -117,7 +142,7 @@
       const type = ['hero', 'cards', 'cta'].includes(section.type) ? section.type : 'text';
       const area = node('section', 'section ' + type);
       if (section.id) area.id = section.id;
-      const styles = ['features', 'tiles', 'checklist', 'timeline', 'steps', 'gallery', 'worksheet', 'report', 'career-timeline', 'education'];
+      const styles = ['features', 'tiles', 'checklist', 'timeline', 'steps', 'gallery', 'worksheet', 'report', 'career-timeline', 'education', 'testimonials', 'testimonial-media'];
       const defaultStyles = { approach: 'features', subjects: 'tiles', benefits: 'checklist', lesson: 'timeline', 'first-lesson': 'steps' };
       const presentation = section.presentation ?? defaultStyles[section.id];
       if (styles.includes(presentation)) area.className += ' ' + presentation;
@@ -177,6 +202,15 @@
             photo.className = 'card-photo';
             item.append(photo);
           }
+          if (presentation === 'testimonial-media' && /^(https:\/\/|\.\.?(?:\/))[\s\S]+/i.test(card.video || '')) {
+            const video = node('video', 'card-photo');
+            video.src = card.video;
+            video.controls = true;
+            video.playsInline = true;
+            video.preload = 'none';
+            video.setAttribute('aria-label', card.heading || 'Video testimonial');
+            item.append(video);
+          }
           add(item, 'p', 'featured-label', card.featuredLabel);
           add(item, 'span', 'symbol', card.symbol);
           add(item, 'p', 'credential-period', card.period);
@@ -201,7 +235,8 @@
           }
           if (item.childElementCount) grid.append(item);
         }
-        if (grid.childElementCount) area.append(grid);
+        if (grid.childElementCount && presentation === 'testimonials') addTestimonials(area, grid);
+        else if (grid.childElementCount) area.append(grid);
         else if (presentation === 'gallery') add(area, 'p', 'gallery-status', section.emptyMessage);
       }
       if (/^https:\/\//i.test(section.resourceUrl || '')) {

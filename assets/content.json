@@ -338,6 +338,47 @@
       ]
     },
     {
+      "id": "testimonials",
+      "type": "cards",
+      "presentation": "testimonials",
+      "nav": "Testimonials",
+      "heading": "What families say",
+      "cards": [
+        {
+          "heading": "Parent feedback",
+          "body": "A parent testimonial will appear here."
+        },
+        {
+          "heading": "Student feedback",
+          "body": "A student testimonial will appear here."
+        },
+        {
+          "heading": "Parent feedback",
+          "body": "More feedback from parents coming soon."
+        },
+        {
+          "heading": "Student feedback",
+          "body": "More feedback from students coming soon."
+        }
+      ]
+    },
+    {
+      "id": "testimonial-media",
+      "type": "cards",
+      "presentation": "testimonial-media",
+      "heading": "Photos and video testimonials",
+      "cards": [
+        {
+          "heading": "Photos",
+          "body": "Photos will be added here."
+        },
+        {
+          "heading": "Videos",
+          "body": "Video testimonials will be added here."
+        }
+      ]
+    },
+    {
       "id": "trial",
       "type": "cta",
       "label": "YOUR FIRST LESSON",
