@@ -766,3 +766,157 @@ body[data-page="experience"] main > .section:first-child .copy { max-width: 760p
   #home h1, #home h2 { font-size: clamp(3rem, 10.4vw, 5rem); }
   #home .portrait { min-height: clamp(260px, 63vw, 420px); }
 }
+
+/* After-school Study */
+:root {
+  --study-amber: #f1cf93;
+  --study-edge: color-mix(in srgb, var(--study-amber) 26%, transparent);
+}
+main > .section { padding-block: clamp(42px, 6.5vw, 84px); }
+main > .section > .copy > h2,
+main > .section .section-title h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 700;
+  font-size: clamp(2.15rem, 4.7vw, 4.15rem);
+  line-height: 1.03;
+  letter-spacing: -.045em;
+}
+main > .section .eyebrow { color: var(--study-amber); }
+#subjects .eyebrow, #benefits .eyebrow, #recognition .eyebrow, #trial .eyebrow {
+  color: var(--deep);
+}
+.header { border-color: var(--study-edge); }
+.footer { border-top: 1px solid var(--study-edge); }
+
+#subjects { border-bottom-style: solid; }
+#subjects.tiles .paper {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  border-color: color-mix(in srgb, var(--deep) 20%, transparent);
+  border-top: 4px solid color-mix(in srgb, var(--deep) 45%, #e4bc76);
+  background: color-mix(in srgb, var(--paper) 42%, white);
+}
+#subjects .level-chip { background: #fff9eb; border-color: #8d7755; }
+
+#approach.features {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  column-gap: clamp(24px, 5vw, 68px);
+  row-gap: 24px;
+  background: var(--board);
+}
+#approach.features::after {
+  content: "";
+  grid-area: 1 / 2;
+  min-height: clamp(170px, 25vw, 295px);
+  border: 1px solid var(--study-edge);
+  border-radius: 14px;
+  background: var(--deep) url('./guided-practice.webp') center / cover no-repeat;
+}
+#approach.features .cards-grid {
+  grid-column: 1 / -1;
+  margin-top: 0;
+}
+#approach.features .paper {
+  background: var(--deep);
+  border-color: var(--study-edge);
+  border-radius: 12px;
+}
+#approach.features .symbol { color: var(--study-amber); border: 0; width: auto; justify-content: start; }
+
+#lesson.timeline {
+  background: var(--deep);
+  align-items: start;
+}
+#lesson .cards-grid {
+  padding: 6px clamp(14px, 2.5vw, 28px);
+  background: var(--board);
+  border-color: var(--study-edge);
+  border-radius: 14px;
+}
+#lesson .paper + .paper { border-top: 1px solid var(--study-edge); }
+#lesson .symbol {
+  color: var(--study-amber);
+  font: 750 clamp(.86rem, 1.6vw, 1.15rem)/1.25 var(--body), system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+
+#benefits { background: color-mix(in srgb, var(--paper) 75%, white); }
+#benefits .symbol { color: var(--deep); background: #e9d9b8; border: 0; }
+#benefits .paper { padding-block: 17px; }
+
+#education .paper {
+  background: var(--board);
+  border-color: var(--study-edge);
+  border-radius: 14px;
+}
+#education .credential-grade { border-color: var(--study-amber); color: var(--study-amber); }
+#education .section-resource { color: var(--study-amber); }
+
+#recognition .paper:not(.featured-card) {
+  background: color-mix(in srgb, var(--paper) 50%, white);
+  border-inline-start: 3px solid #9d7740;
+  border-radius: 12px;
+}
+#recognition .paper h3 { font-size: clamp(1.4rem, 2.4vw, 2.1rem); }
+#recognition .featured-card h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  letter-spacing: -.035em;
+  font-size: clamp(2rem, 4vw, 3.5rem);
+}
+
+#teaching-roles { background: var(--board); }
+#teaching-roles .section-badge { border-color: var(--study-edge); color: var(--study-amber); }
+#teaching-roles .cards-grid { border-color: var(--study-edge); }
+#teaching-roles .paper::before { background: var(--study-amber); box-shadow: 0 0 0 4px var(--board); }
+#teaching-roles .symbol {
+  color: var(--study-amber);
+  font: 750 .97rem/1.4 var(--body), system-ui, sans-serif;
+}
+
+#teaching-gallery .cards-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+#teaching-gallery .paper {
+  overflow: hidden;
+  padding: 0 0 20px;
+  border-color: var(--study-edge);
+  border-radius: 14px;
+}
+#teaching-gallery .card-photo { border-radius: 0; aspect-ratio: 16 / 10; }
+#teaching-gallery .paper :is(h3, p) { margin-inline: 18px; }
+
+#testimonials { background: var(--board); }
+#testimonials .testimonial-toggle { background: var(--deep); border-color: var(--study-edge); }
+#testimonials .paper {
+  background: var(--deep);
+  border-color: var(--study-edge);
+  border-radius: 12px;
+}
+#testimonial-media { background: var(--board); }
+#testimonial-media .paper {
+  background: transparent;
+  border: 1px dashed var(--study-edge);
+  border-radius: 12px;
+}
+
+#trial {
+  background: var(--paper);
+  border-top: 3px solid #c39a57;
+}
+#trial .button { background: var(--lime); color: var(--deep); }
+#trial > .note {
+  border: 1px solid #9d7740;
+  border-radius: 12px;
+  color: var(--deep);
+  background: #f7ebd0;
+  font-family: Georgia, "Times New Roman", serif;
+  transform: none;
+}
+
+@media (max-width: 720px) {
+  #approach.features { grid-template-columns: 1fr; }
+  #approach.features::after { grid-area: 2 / 1; }
+  #approach.features .cards-grid { grid-area: 3 / 1; }
+  #teaching-gallery .cards-grid { grid-template-columns: 1fr; }
+}
