@@ -9,12 +9,12 @@
   "footer": "Thayananth Kumaresan · Online Private Tutoring",
   "contactLabel": "WhatsApp",
   "theme": {
-    "board": "#102f25",
-    "deep": "#0b241c",
-    "ink": "#fff9e8",
+    "board": "#19352a",
+    "deep": "#10241b",
+    "ink": "#fff6e2",
     "lime": "#d0ef69",
     "pink": "#fa91cd",
-    "paper": "#f8f1d9",
+    "paper": "#f2e8d2",
     "displayFont": "Bricolage Grotesque",
     "handFont": "Kalam",
     "bodyFont": "DM Sans"

@@ -84,25 +84,23 @@ nav a:hover, .secondary:hover { color: var(--lime); }
 .body { max-width: 55ch; margin-top: 17px; color: var(--muted); white-space: pre-line; }
 .hero, .cta { display: grid; grid-template-columns: 1.12fr .88fr; align-items: center; gap: clamp(25px, 6vw, 90px); }
 .hero:has(> :only-child), .cta:has(> :only-child) { grid-template-columns: 1fr; }
-.hero {
-  min-height: min(690px, 81vh);
-  isolation: isolate;
-  background:
-    radial-gradient(ellipse at 75% 53%, color-mix(in srgb, var(--lime) 13%, var(--board)), transparent 56%),
-    linear-gradient(155deg, var(--board), var(--deep));
+#home {
+  grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr);
+  min-height: min(650px, 80vh);
+  gap: clamp(24px, 5vw, 72px);
+  background: var(--deep);
 }
-.hero::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  pointer-events: none;
-  opacity: .22;
-  background:
-    repeating-linear-gradient(167deg, transparent 0 43px, #d6e8ce20 54px, transparent 91px),
-    radial-gradient(circle at center, #c7dbc660 .65px, transparent 1px) 0 0 / 5px 5px;
+#home:has(> :only-child) { grid-template-columns: 1fr; }
+#home h1, #home h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(3.25rem, 6.1vw, 6rem);
+  font-weight: 700;
+  line-height: .96;
+  letter-spacing: -.055em;
+  text-wrap: initial;
 }
-.hero h1, .hero h2 { font-size: clamp(3.45rem, 8.1vw, 7.6rem); line-height: .9; letter-spacing: -.08em; }
+#home .highlight { color: #f1cf93; }
+
 .highlight {
   margin-top: 18px;
   color: var(--lime);
@@ -720,4 +718,51 @@ body[data-page="experience"] main > .section:first-child .copy { max-width: 760p
 }
 @keyframes testimonial-scroll {
   to { transform: translateX(-50%); }
+}
+
+/* The lamp-lit study desk is decorative. The tutor portrait retains its alt text. */
+#home .portrait {
+  display: flex;
+  align-items: end;
+  gap: clamp(8px, 1.7vw, 18px);
+  width: 100%;
+  min-height: clamp(310px, 36vw, 485px);
+  margin: 0;
+  padding: clamp(14px, 2vw, 24px);
+  border: 1px solid color-mix(in srgb, #f1cf93 37%, var(--deep));
+  border-radius: 18px;
+  background:
+    linear-gradient(0deg, #102017d9, transparent 48%),
+    var(--board) url('./after-school-study.webp') center / cover no-repeat;
+}
+#home .portrait::before, #home .portrait::after { content: none; }
+#home .portrait img {
+  width: clamp(64px, 8vw, 112px);
+  aspect-ratio: 1;
+  flex: 0 0 auto;
+  object-position: center 32%;
+  border: 2px solid #f1cf93;
+  border-radius: 12px;
+}
+#home .portrait .note {
+  position: static;
+  transform: none;
+  border: 0;
+  padding: 0 0 3px;
+  background: transparent;
+  box-shadow: none;
+  color: var(--ink);
+  font: 700 clamp(.92rem, 1.5vw, 1.12rem)/1.35 var(--body), system-ui, sans-serif;
+}
+#subjects.tiles .paper {
+  background: color-mix(in srgb, var(--card, var(--paper)) 23%, var(--paper));
+  box-shadow: none;
+}
+#recognition .paper:not(.featured-card) {
+  background: color-mix(in srgb, var(--card, var(--paper)) 28%, var(--paper));
+}
+@media (max-width: 780px) {
+  #home { grid-template-columns: 1fr; min-height: 0; }
+  #home h1, #home h2 { font-size: clamp(3rem, 10.4vw, 5rem); }
+  #home .portrait { min-height: clamp(260px, 63vw, 420px); }
 }
