@@ -36,7 +36,7 @@
       "id": "subjects",
       "type": "cards",
       "nav": "Subjects",
-      "label": "WHAT WE CAN WORK ON",
+      "label": "What we can work on",
       "heading": "Subjects I teach",
       "body": "Online lessons for Malaysian secondary students. Here’s what I teach by form level.",
       "cards": [
@@ -61,7 +61,7 @@
     {
       "id": "approach",
       "type": "cards",
-      "label": "MY TEACHING APPROACH",
+      "label": "My teaching approach",
       "heading": "Make it click.",
       "body": "I start by finding the step that feels confusing. Then we work through an example together and your child tries a similar one on their own.",
       "cards": [
@@ -95,7 +95,7 @@
     {
       "id": "lesson",
       "type": "cards",
-      "label": "A TYPICAL 60-MINUTE CLASS",
+      "label": "A typical 60-minute class",
       "heading": "How a lesson flows",
       "cards": [
         {
@@ -135,7 +135,7 @@
       "id": "benefits",
       "type": "cards",
       "nav": "",
-      "label": "WHAT YOUR CHILD RECEIVES",
+      "label": "What your child receives",
       "heading": "Support in class and between lessons",
       "cards": [
         {
@@ -181,7 +181,7 @@
       "id": "education",
       "type": "cards",
       "presentation": "education",
-      "label": "EDUCATION",
+      "label": "Education",
       "heading": "My academic background",
       "cards": [
         {
@@ -213,7 +213,7 @@
       "id": "recognition",
       "type": "cards",
       "presentation": "standard",
-      "label": "SELECTED RECOGNITION",
+      "label": "Selected recognition",
       "heading": "Awards, scholarships & media",
       "cards": [
         {
@@ -307,7 +307,7 @@
       "id": "teaching-gallery",
       "type": "cards",
       "presentation": "gallery",
-      "label": "IN THE CLASSROOM",
+      "label": "In the classroom",
       "heading": "Teaching gallery",
       "body": "Photos from lessons, workshops, and school enrichment activities.",
       "emptyMessage": "Teaching photos will be added here as they become available.",
@@ -345,20 +345,8 @@
       "heading": "What families say",
       "cards": [
         {
-          "heading": "Parent feedback",
-          "body": "A parent testimonial will appear here."
-        },
-        {
-          "heading": "Student feedback",
-          "body": "A student testimonial will appear here."
-        },
-        {
-          "heading": "Parent feedback",
-          "body": "More feedback from parents coming soon."
-        },
-        {
-          "heading": "Student feedback",
-          "body": "More feedback from students coming soon."
+          "heading": "Parent and student feedback",
+          "body": "Testimonials coming soon."
         }
       ]
     },
@@ -381,7 +369,7 @@
     {
       "id": "trial",
       "type": "cta",
-      "label": "YOUR FIRST LESSON",
+      "label": "Your first lesson",
       "heading": "Try a full hour, free.",
       "body": "Your child can experience my teaching style in a free, one-to-one, 60-minute trial class. Afterwards, you can decide whether to continue. Send me their year level and subject on WhatsApp to find a time.",
       "action": "Book on WhatsApp",

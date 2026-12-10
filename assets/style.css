@@ -71,9 +71,9 @@ nav a:hover, .secondary:hover { color: var(--lime); }
 .eyebrow {
   margin-bottom: .8rem;
   color: var(--lime);
-  font-size: .72rem;
-  font-weight: 800;
-  letter-spacing: .15em;
+  font-size: .875rem;
+  font-weight: 700;
+  letter-spacing: .025em;
 }
 .section h1, .section h2 {
   font: 750 clamp(2.15rem, 5.1vw, 4.65rem)/.98 var(--display), system-ui, sans-serif;
@@ -732,7 +732,7 @@ body[data-page="experience"] main > .section:first-child .copy { max-width: 760p
   background: color-mix(in srgb, var(--card, var(--paper)) 28%, var(--paper));
 }
 
-/* After-school Study */
+/* After-school Study, refined with the Unslop workflow by Damir Sokolovsky (https://github.com/heydamir/unslop). */
 :root {
   --study-amber: #f1cf93;
   --study-edge: color-mix(in srgb, var(--study-amber) 26%, transparent);
@@ -740,14 +740,14 @@ body[data-page="experience"] main > .section:first-child .copy { max-width: 760p
 main > .section:not(#home, #benefits, #teaching-gallery, #trial) { padding-block: clamp(42px, 6.5vw, 84px); }
 main > .section:not(#home, #benefits, #teaching-gallery, #trial) > .copy > h2,
 main > .section:not(#home, #benefits, #teaching-gallery, #trial) .section-title h2 {
-  font-family: Georgia, "Times New Roman", serif;
+  font-family: var(--display), system-ui, sans-serif;
   font-weight: 700;
   font-size: clamp(2.15rem, 4.7vw, 4.15rem);
   line-height: 1.03;
   letter-spacing: -.045em;
 }
 main > .section:not(#home, #benefits, #teaching-gallery, #trial) .eyebrow { color: var(--study-amber); }
-#subjects .eyebrow, #recognition .eyebrow {
+#subjects.tiles .eyebrow, #recognition .eyebrow {
   color: var(--deep);
 }
 .header { border-color: var(--study-edge); }
@@ -872,3 +872,10 @@ main > .section:not(#home, #benefits, #teaching-gallery, #trial) .eyebrow { colo
   --line: color-mix(in srgb, var(--ink) 24%, transparent);
   --muted: color-mix(in srgb, var(--ink) 78%, var(--deep));
 }
+
+#subjects .cards-grid { align-items: start; }
+#subjects.tiles .paper { padding: clamp(16px, 2vw, 24px); }
+#subjects .level-group { margin-top: 12px; }
+#recognition .paper:not(.featured-card) :is(p, .card-list) { margin-top: 16px; }
+.testimonial-viewport:not(.has-loop) { margin-top: 20px; }
+.testimonial-viewport:not(.has-loop) .paper { width: min(72vw, 360px); }
