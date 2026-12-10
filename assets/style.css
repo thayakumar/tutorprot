@@ -746,7 +746,7 @@ main > .section:not(#home, #benefits, #teaching-gallery, #trial) .section-title 
   line-height: 1.03;
   letter-spacing: -.045em;
 }
-main > .section:not(#home, #benefits, #teaching-gallery, #trial) .eyebrow { color: var(--study-amber); }
+main > .section:not(:where(#home, #benefits, #teaching-gallery, #trial)) .eyebrow { color: var(--study-amber); }
 #subjects.tiles .eyebrow, #recognition .eyebrow {
   color: var(--deep);
 }
